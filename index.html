@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>History of the Internet — Clean Edition | Built by Ahmed Ali</title>
+  <title>History of the Internet — Balanced Edition | Built by Ahmed Ali</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -316,7 +316,10 @@
       width: 100%;
     }
     @media (min-width: 720px) {
-      .quick-links-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .quick-links-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1024px) {
+      .quick-links-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
     }
 
     .nav-tab {
@@ -1593,86 +1596,7 @@
 
 
 
-    /* Streamlined Era Accordion, Jump Pills & Flashcard (100% Locked Gazette Palette) */
-    .era-jump-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: var(--sp-4);
-      direction: ltr;
-    }
-    .era-jump-pill {
-      text-decoration: none;
-      font-family: var(--font-meta);
-      font-size: 0.86rem;
-      font-weight: 700;
-      padding: 6px 12px;
-      border: 1.5px solid var(--border-main);
-      background: var(--surface);
-      color: var(--ink);
-      box-shadow: var(--frame-shadow-sm);
-      transition: background 0.14s ease, transform 0.1s ease;
-    }
-    .era-jump-pill:hover { background: var(--secondary); transform: translateY(-1px); }
-
-    .era-acc {
-      border: 2px solid var(--border-main);
-      background: var(--surface);
-      box-shadow: var(--frame-shadow);
-      margin-bottom: var(--sp-4);
-      overflow: hidden;
-    }
-    .era-acc-head {
-      list-style: none;
-      cursor: pointer;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 14px 18px;
-      background: var(--secondary);
-      border-bottom: 2px solid transparent;
-      user-select: none;
-      transition: background 0.14s ease;
-    }
-    .era-acc-head::-webkit-details-marker { display: none; }
-    .era-acc-head:hover { background: var(--tab-hover); }
-    .era-acc[open] > .era-acc-head { border-bottom-color: var(--border-main); }
-    .era-acc-title-wrap { min-width: 0; }
-    .era-acc-en {
-      display: block;
-      font-family: var(--font-en);
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--ink);
-      direction: ltr;
-      text-align: right;
-    }
-    .era-acc-ar {
-      display: block;
-      font-family: var(--font-ar);
-      font-size: 0.98rem;
-      font-weight: 700;
-      color: var(--primary);
-      margin-top: 2px;
-    }
-    .era-acc-badge {
-      font-family: var(--font-meta);
-      font-size: 0.84rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border: 1.5px solid var(--border-main);
-      background: var(--surface);
-      color: var(--primary);
-      direction: ltr;
-      flex-shrink: 0;
-    }
-    .era-acc[open] > .era-acc-head .era-acc-badge::after { content: " ▲"; }
-    .era-acc:not([open]) > .era-acc-head .era-acc-badge::after { content: " ▼"; }
-    .era-acc-body { padding: 18px; background: var(--surface); }
-    @media (max-width: 640px) { .era-acc-body { padding: 14px; } }
-
+    /* Flashcards & Clean Card Rhythm (100% Locked Gazette Palette + 8-pt Grid) */
     .flashcard-wrap {
       border: 2px solid var(--border-main);
       background: var(--surface);
@@ -1693,8 +1617,8 @@
       direction: ltr;
     }
     .flashcard-face {
-      padding: 28px 20px;
-      min-height: 150px;
+      padding: 28px 24px;
+      min-height: 152px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -1716,7 +1640,7 @@
       font-size: clamp(1.05rem, 2.2vw, 1.3rem);
       font-weight: 700;
       color: var(--ink);
-      max-width: 52ch;
+      max-width: 54ch;
       line-height: 1.65;
     }
     .flashcard-controls {
@@ -1728,15 +1652,36 @@
       justify-content: center;
       gap: 10px;
     }
-
+    .card-story-p {
+      margin: 0 0 10px;
+      font-family: var(--font-ar);
+      font-size: 1rem;
+      line-height: 1.78;
+      color: var(--ink);
+    }
+    .card-story-p:last-child { margin-bottom: 0; }
+    .story-analogy {
+      margin-top: 10px;
+      padding: 10px 14px;
+      background: var(--accent-20);
+      border: 1px solid var(--border-main);
+      border-inline-start: 4px solid var(--accent);
+      font-size: 0.95rem;
+      line-height: 1.68;
+    }
+    [data-theme="dark"] .story-analogy {
+      background-color: var(--secondary-45);
+      border-color: var(--border-main);
+      border-inline-start-color: var(--accent);
+    }
     .hidden { display: none !important; }
   </style>
 </head>
 <body>
   <div class="gazette-shell-top">
     <div class="top-utility-bar">
-      <span>SECTION 1.7 • HISTORY OF THE INTERNET (CLEAN EDITION) • BUILT BY AHMED ALI</span>
-      <span id="global-score-pill">QUIZ: 0 / 20 ANSWERED</span>
+      <span>SECTION 1.7 • HISTORY OF THE INTERNET (BALANCED EDITION) • BUILT BY AHMED ALI</span>
+      <span id="global-score-pill">PROGRESS: 0 / 30 ANSWERED</span>
       <button type="button" class="theme-toggle-btn" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="Toggle Dark Mode">
         <span id="theme-toggle-icon">🌙</span>
         <span id="theme-toggle-label">الوضع الليلي</span>
@@ -1756,28 +1701,35 @@
   <div class="gazette-shell">
     <nav class="quick-links-wrap" aria-label="Primary Navigation">
       <div class="quick-links-label">
-        <span>QUICK NAVIGATION • نسخة خفيفة ومركّزة بدون حشو</span>
-        <span class="font-meta">4 CLEAN SECTIONS</span>
+        <span>QUICK NAVIGATION • النسخة المتوازنة (شرح كامل بدون تعقيد ولا اختصار مخل)</span>
+        <span class="font-meta">5 BALANCED SECTIONS</span>
       </div>
       <div class="quick-links-grid" id="main-nav">
-        <button class="nav-tab active" data-view="story">
+        <button class="nav-tab active" data-view="p1">
           <div>
-            <span class="tab-title">1. الشرح المختصر</span>
-            <span class="tab-sub">5 ERAS (1.7.1 – 1.7.5)</span>
+            <span class="tab-title">1. البداية (1961–1980)</span>
+            <span class="tab-sub">1.7.1 &amp; 1.7.2 • 2 LABS</span>
           </div>
           <span class="tab-arrow">↗</span>
         </button>
-        <button class="nav-tab" data-view="timeline">
+        <button class="nav-tab" data-view="p2">
           <div>
-            <span class="tab-title">2. التواريخ والبطاقات</span>
-            <span class="tab-sub">12 DATES + 10 FLASHCARDS</span>
+            <span class="tab-title">2. الثمانينيات (1980–1990)</span>
+            <span class="tab-sub">1.7.3 • FLAG DAY &amp; DNS</span>
+          </div>
+          <span class="tab-arrow">↗</span>
+        </button>
+        <button class="nav-tab" data-view="p3">
+          <div>
+            <span class="tab-title">3. التسعينيات والألفية</span>
+            <span class="tab-sub">1.7.4 &amp; 1.7.5 • 1 LAB</span>
           </div>
           <span class="tab-arrow">↗</span>
         </button>
         <button class="nav-tab" data-view="quiz">
           <div>
-            <span class="tab-title">3. اختبار سريع</span>
-            <span class="tab-sub">★ 20 FOCUSED QUESTIONS</span>
+            <span class="tab-title">4. التواريخ والاختبار</span>
+            <span class="tab-sub">★ 18 DATES • 30 Qs</span>
           </div>
           <span class="tab-arrow">↗</span>
         </button>
@@ -1794,22 +1746,29 @@
     <main id="app-root"></main>
 
     <footer class="gazette-footer">
-      INTERNET HISTORY GAZETTE (CLEAN EDITION) • <strong>BUILT BY AHMED ALI</strong> • SECTION 1.7 • 5 ERAS • 12 DATES • 20 QUESTIONS
+      INTERNET HISTORY GAZETTE (BALANCED EDITION) • <strong>BUILT BY AHMED ALI</strong> • SECTION 1.7 • 11 TOPICS • 4 INTERACTIVE LABS • 18 DATES • 30 QUESTIONS
     </footer>
   </div>
 
   <script>
-    const APP_DATA = {"eras": [{"id": "era-1", "code": "1.7.1 • 1961–1972", "titleEn": "1.7.1 The Development of Packet Switching (1961–1972)", "titleAr": "1. البداية: ولادة الـ Packet Switching وشبكة ARPAnet وأول إيميل", "open": true, "enPoints": ["<strong>Telephone vs. Computers:</strong> Telephone networks used <strong>Circuit Switching</strong> (good for <em>constant-rate</em> voice). Timeshared computers produced <strong>bursty traffic</strong> (active bursts + idle pauses) → needed <strong>Packet Switching</strong> (efficient &amp; robust).", "<strong>3 Independent Research Groups:</strong> <strong>MIT</strong> (Leonard Kleinrock — first published work, queuing theory), <strong>Rand</strong> (Paul Baran — secure military voice, 1964), and <strong>NPL</strong> in England (Donald Davies &amp; Roger Scantlebury).", "<strong>ARPAnet:</strong> Planned by <strong>Lawrence Roberts (1967)</strong> — the first packet-switched network and direct ancestor of today's Internet.", "<strong>1969 (4 Nodes):</strong> First packet switches (<strong>IMPs</strong>) installed at <strong>UCLA, SRI, UC Santa Barbara, and Univ. of Utah</strong>.", "<strong>1972 Milestones:</strong> Grew to <strong>~15 nodes</strong> • First host-to-host protocol <strong>NCP (Network-Control Protocol)</strong> • <strong>First e-mail program</strong> written by <strong>Ray Tomlinson</strong>."], "arSummary": "في الستينيات كانت شبكة التليفون شغالة بـ <strong>Circuit Switching</strong> (مناسبة للصوت المستمر). لكن بيانات الكمبيوتر <strong>متقطعة (Bursty)</strong>، فـ 3 فرق بحثية بدون علم بعض (<strong>MIT</strong> بقيادة Kleinrock، و<strong>Rand</strong> بقيادة Baran، و<strong>NPL</strong> في بريطانيا) اخترعوا <strong>Packet Switching</strong> كبديل أكفأ وأقوى. في <strong>1967</strong> حط Roberts خطة <strong>ARPAnet</strong>، وفي <strong>1969</strong> بدأت بأول <strong>4 عقد (IMPs)</strong> في UCLA و SRI و UCSB و Utah، وبحلول <strong>1972</strong> وصلت لـ <strong>15 عقدة</strong> + أول بروتوكول <strong>NCP</strong> + <strong>أول إيميل</strong> (Ray Tomlinson).", "basmaga": ["صوت التليفون = Constant Rate (Circuit) | الكمبيوتر = Bursty (Packet)", "3 فرق مستقلة: MIT (Kleinrock) • Rand (Baran) • NPL (Davies & Scantlebury)", "1967: خطة ARPAnet (Roberts) • 1969: 4 عقد IMP (أولهم UCLA)", "1972: 15 nodes + بروتوكول NCP + أول E-mail (Ray Tomlinson)"]}, {"id": "era-2", "code": "1.7.2 • 1972–1980", "titleEn": "1.7.2 Proprietary Networks and Internetworking (1972–1980)", "titleAr": "2. السبعينيات: الشبكات المغلقة، ربط الشبكات (TCP/UDP/IP)، وولادة Ethernet", "open": false, "enPoints": ["<strong>Growing Closed Networks:</strong> Early ARPAnet was a closed network. New stand-alone networks appeared: <strong>ALOHANet</strong> (Hawaii microwave/radio), <strong>Telenet</strong> (commercial BBN), <strong>Cyclades</strong> (France), and <strong>IBM's SNA</strong>.", "<strong>Internetting (Network of Networks):</strong> Pioneered by <strong>Vinton Cerf &amp; Robert Kahn (1974)</strong> under DARPA to connect different networks together.", "<strong>Birth of TCP, UDP &amp; IP:</strong> Early TCP combined reliable delivery + forwarding. To support fast, unreliable apps like <em>packetized voice</em>, <strong>IP</strong> (forwarding) was separated out and <strong>UDP</strong> was created → <strong>TCP, UDP, and IP</strong> were conceptually in place by the end of the 1970s.", "<strong>ALOHA → Ethernet:</strong> <strong>Norman Abramson's ALOHA (1970)</strong> was the first multiple-access protocol (shared radio). <strong>Metcalfe &amp; Boggs (1976)</strong> built <strong>Ethernet</strong> on it for wired shared networks → foundation of today's <strong>PC LANs</strong>."], "arSummary": "لما نجحت ARPAnet ظهرت شبكات مستقلة مغلقة (زي <strong>ALOHANet</strong> و <strong>Telenet</strong> و <strong>Cyclades</strong> و <strong>IBM SNA</strong>). فـ <strong>Cerf &amp; Kahn (1974)</strong> صمموا فكرة <strong>ربط الشبكات (Internetting)</strong>، وانفصل <strong>IP</strong> عن Early TCP واخترعوا <strong>UDP</strong> (للصوت السريع) فبقى الثلاثي <strong>TCP / UDP / IP</strong> جاهز مفاهيمياً بنهاية السبعينيات. وفي نفس الفترة: <strong>ALOHA</strong> (أول multiple-access بالراديو) بنى عليه <strong>Metcalfe &amp; Boggs</strong> بروتوكول <strong>Ethernet (1976)</strong> كأساس لشبكات الـ LAN!", "basmaga": ["Cerf & Kahn (1974) = مصطلح internetting (شبكة من الشبكات)", "فصل IP عن Early TCP + اختراع UDP (للصوت) → الثلاثي جاهز نهاية السبعينيات", "ALOHA (Abramson 1970) = أول multiple-access (راديو في هاواي)", "Ethernet (Metcalfe & Boggs 1976) = مبني على ALOHA وأساس الـ PC LANs"]}, {"id": "era-3", "code": "1.7.3 • 1980–1990", "titleEn": "1.7.3 A Proliferation of Networks (1980–1990)", "titleAr": "3. الثمانينيات: القفزة لـ 100,000 جهاز، يوم Flag Day (1983)، الـ DNS، و Minitel", "open": false, "enPoints": ["<strong>Massive Host Growth:</strong> From <strong>~200 hosts</strong> (end of 1970s) to <strong>100,000 hosts</strong> (end of 1980s — public Internet = confederation of networks).", "<strong>University Networks:</strong> <strong>BITNET</strong> (Northeast e-mail/files), <strong>CSNET</strong> (researchers without ARPAnet), and <strong>NSFNET (1986)</strong> (supercomputing backbone: <strong>56 kbps → 1.5 Mbps</strong>).", "<strong>January 1, 1983 (Flag Day — RFC 801):</strong> Official mandatory switch of ALL ARPAnet hosts from <strong>NCP</strong> to <strong>TCP/IP</strong>.", "<strong>Congestion Control &amp; DNS:</strong> Late 1980s added <strong>host-based congestion control</strong> to TCP (Van Jacobson) and developed <strong>DNS</strong> (maps names like <code>gaia.cs.umass.edu</code> ↔ 32-bit IP).", "<strong>France's Minitel:</strong> Government-sponsored <strong>X.25</strong> home network; exploded in <strong>1984</strong> with free home terminals — reached French homes <strong>10 years before</strong> most Americans heard of the Internet."], "arSummary": "في الثمانينيات قفز العدد من <strong>200</strong> إلى <strong>100,000 جهاز</strong> بفضل شبكات الجامعات (<strong>BITNET</strong> و <strong>CSNET</strong> و <strong>NSFNET سنة 1986</strong> بسرعة <code>56 kbps ← 1.5 Mbps</code>). ويوم <strong>1 يناير 1983 (Flag Day)</strong> أُجبرت كل الأجهزة على التحوّل من <strong>NCP</strong> إلى <strong>TCP/IP</strong>، وتضاف بعدها <strong>TCP Congestion Control</strong> ونظام <strong>DNS</strong> لترجمة الأسماء لـ IP. وبالتوازي أطلقت فرنسا <strong>Minitel</strong> (بروتوكول X.25 وأجهزة مجانية في <strong>1984</strong>) فسبقت أمريكا بـ <strong>10 سنين</strong>!", "basmaga": ["القفزة: ~200 host (نهاية 70s) ← 100,000 host (نهاية 80s)", "1 يناير 1983 (Flag Day / RFC 801): تحويل إجباري من NCP إلى TCP/IP", "NSFNET (1986): 56 kbps → 1.5 Mbps • TCP Congestion Control + DNS", "Minitel (فرنسا): X.25 + أجهزة مجانية 1984 • سبق أمريكا بـ 10 سنين"]}, {"id": "era-4", "code": "1.7.4 • THE 1990s", "titleEn": "1.7.4 The Internet Explosion (The 1990s)", "titleAr": "4. التسعينيات: اختراع الويب في CERN، حرب المتصفحات، الـ 4 Killer Apps، وفقاعة 2000", "open": false, "enPoints": ["<strong>Commercialization:</strong> <strong>ARPAnet</strong> ceased to exist. <strong>NSFNET</strong> lifted commercial bans (<strong>1991</strong>) and was decommissioned (<strong>1995</strong>) → <strong>Commercial ISPs</strong> took over the backbone.", "<strong>World Wide Web (CERN, 1989–1991):</strong> Invented by <strong>Tim Berners-Lee</strong> with <strong>4 key components: HTML, HTTP, Web server, and Browser</strong>.", "<strong>Browsers &amp; War:</strong> End of <strong>1993</strong>: ~200 Web servers + GUI browsers (<strong>Mosaic → Netscape</strong>). <strong>1995</strong>: students on Netscape daily + Web commerce. <strong>1996</strong>: <strong>Browser War</strong> (Netscape vs. <strong>Microsoft</strong> → Microsoft won).", "<strong>4 Killer Applications:</strong> (1) <strong>E-mail</strong> (attachments/Web-mail), (2) <strong>The Web</strong> (browsing/commerce), (3) <strong>Instant Messaging</strong> (contact lists), (4) <strong>P2P MP3 file sharing</strong> (<strong>Napster</strong>).", "<strong>Dot-Com Crash &amp; Big Winners:</strong> Internet stocks crashed in <strong>2000–2001</strong>; <strong>6 Big Winners</strong> emerged: <strong>Microsoft, Cisco, Yahoo, eBay, Google, Amazon</strong>."], "arSummary": "في التسعينيات انتهت ARPAnet وفتحت NSFNET للتجارة (<strong>1991</strong>) ثم أُغلقت (<strong>1995</strong>) لصالح الـ Commercial ISPs. والحدث الأكبر كان اختراع <strong>الويب (WWW)</strong> في <strong>CERN</strong> على يد <strong>Tim Berners-Lee</strong> بمكوناته الأربعة (<strong>HTML, HTTP, Web server, Browser</strong>). في <strong>1993</strong> كان فيه 200 سيرفر وظهرت متصفحات GUI (<strong>Mosaic → Netscape</strong>)، وفي <strong>1996</strong> اشتعلت <strong>حرب المتصفحات</strong> وفازت بها <strong>Microsoft</strong>. ورغم <strong>انهيار أسهم الإنترنت (2000–2001)</strong>، ظهرت الـ <strong>4 Killer Apps</strong> (بقيادة Napster في الـ P2P) والـ <strong>6 Big Winners</strong>!", "basmaga": ["1991: فتح NSFNET للتجارة • 1995: إغلاق NSFNET وتولي Commercial ISPs", "WWW (Berners-Lee في CERN): HTML + HTTP + Web server + Browser", "1993 (~200 servers) → 1995 (Netscape/Commerce) → 1996 (Browser War: Microsoft won)", "4 Killer Apps: E-mail • Web • IM • Napster P2P | 6 Winners: MS, Cisco, Yahoo, eBay, Google, Amazon"]}, {"id": "era-5", "code": "1.7.5 • 2000 – PRESENT", "titleEn": "1.7.5 The New Millennium (2000 – Present)", "titleAr": "5. الألفية الجديدة: Broadband والفيديو، ثورة 2011 اللاسلكية، السوشيال، الشبكات الخاصة، والـ Cloud", "open": false, "enPoints": ["<strong>Home Broadband &amp; Video:</strong> Cable, DSL, <strong>FTTH (Fiber)</strong>, and <strong>5G fixed wireless</strong> enabled 3 video categories: <strong>User-generated</strong> (YouTube), <strong>On-demand streaming</strong> (Netflix), and <strong>Video conferencing</strong> (Skype, Facetime, Hangouts).", "<strong>Wireless &amp; 2011 Milestone:</strong> Public <strong>WiFi (≥ 54 Mbps)</strong> &amp; <strong>3G/4G</strong> enabled location-based apps and hand-held devices (iPhones, Androids, iPads). In <strong>2011</strong>, <strong>wireless devices surpassed wired devices</strong>!", "<strong>Social Networks:</strong> Facebook, Instagram, Twitter, and <strong>WeChat</strong> (huge in China) — messaging, photo sharing, and <strong>APIs</strong> for apps/distributed games.", "<strong>Private Networks:</strong> <strong>Google &amp; Microsoft</strong> connect global data centers and <strong>bypass the public Internet</strong> by <strong>peering directly with lower-tier ISPs</strong> → near-instant search &amp; e-mail.", "<strong>The Cloud:</strong> Companies &amp; universities run apps on <strong>Amazon EC2, Google App Engine, Microsoft Azure, and Alibaba Cloud</strong> (scalable computing/storage + implicit access to private networks)."], "arSummary": "في الألفية الجديدة: سرعات الـ <strong>Broadband</strong> (Cable, DSL, FTTH, 5G) فجّرت تطبيقات الفيديو (<strong>YouTube, Netflix, Skype/Facetime/Hangouts</strong>). واللاسلكي (<strong>WiFi ≥ 54 Mbps و 3G/4G</strong>) وصل للحظة فارقة في <strong>2011</strong> لما الأجهزة اللاسلكية تخطت السلكية! وبجانب السوشيال ميديا (Facebook, Instagram, Twitter, <strong>WeChat</strong> و الـ APIs)، بنت <strong>Google و Microsoft</strong> شبكاتها الخاصة بربط مباشر (<strong>Direct Peering</strong>) مع الـ lower-tier ISPs لاستجابة فورية، وانتقلت الشركات والجامعات للـ <strong>Cloud</strong> (EC2, Google App Engine, Azure, Alibaba Cloud).", "basmaga": ["Broadband (Cable, DSL, FTTH, 5G) → YouTube • Netflix • Skype/Facetime/Hangouts", "سنة 2011: الأجهزة اللاسلكية تخطت السلكية! (WiFi ≥ 54 Mbps + 3G/4G)", "Google & MS Private Networks: bypass الإنترنت عبر direct peering مع lower-tier ISPs", "Cloud: Amazon EC2 • Google App Engine • MS Azure • Alibaba Cloud"]}], "timeline": [["1961–1964", "1.7.1", "MIT (Kleinrock), Rand (Baran), NPL (Davies/Scantlebury) يخترعون Packet Switching للبيانات الـ Bursty"], ["1967", "1.7.1", "Lawrence Roberts ينشر خطة ARPAnet (أول شبكة Packet-switched وجد الإنترنت)"], ["1969", "1.7.1", "تركيب أول 4 عقد (IMPs) على ARPAnet: UCLA و SRI و UC Santa Barbara و Univ. of Utah"], ["1970 / 1976", "1.7.2", "ALOHA (Abramson — أول multiple-access بالراديو) ← بنى عليه Metcalfe & Boggs بروتوكول Ethernet (PC LANs)"], ["1972", "1.7.1", "ARPAnet تصل ≈ 15 nodes + بروتوكول NCP (أول host-to-host) + أول برنامج E-mail (Ray Tomlinson)"], ["1974–1979", "1.7.2", "Cerf & Kahn يصوغون internetting ← فصل IP عن TCP وتطوير UDP ← الثلاثي TCP/UDP/IP جاهز مفاهيمياً"], ["Jan 1, 1983", "1.7.3", "Flag Day Event (RFC 801): تحويل إجباري لجميع أجهزة ARPAnet من NCP إلى TCP/IP"], ["1984 / 1986", "1.7.3", "1984: نجاح Minitel الفرنسي (X.25 + أجهزة مجانية) • 1986: إنشاء NSFNET (56 kbps → 1.5 Mbps)"], ["Late 1980s", "1.7.3", "تطوير DNS + إضافة TCP Congestion Control (Jacobson) + قفز الأجهزة من 200 إلى 100,000 host"], ["1989–1995", "1.7.4", "Berners-Lee يخترع الويب في CERN (HTML/HTTP/Server/Browser) • 1991 فتح و 1995 إغلاق NSFNET • Netscape"], ["1996–2001", "1.7.4", "1996 حرب المتصفحات (فازت Microsoft) + الـ 4 Killer Apps (Napster) + انهيار 2000–2001 + الـ 6 Big Winners"], ["2000s & 2011", "1.7.5", "Broadband & Video • 2011 اللاسلكي يتخطى السلكي • Social APIs & WeChat • Private Peering • Cloud"]], "flashcards": [["ليه Circuit Switching كان مناسب للتليفون لكن الكمبيوتر احتاج Packet Switching؟", "لأن الصوت بمعدل ثابت (constant rate)، أما بيانات الكمبيوتر فمتقطعة (bursty: نشاط ثم سكون)."], ["مين الـ 3 فرق البحثية اللي أسّست الـ Packet Switching؟", "MIT (Leonard Kleinrock) • Rand (Paul Baran) • NPL في بريطانيا (Davies & Scantlebury)."], ["إيه الـ 3 إنجازات اللي حصلت سنة 1972 على ARPAnet؟", "(1) وصلت ≈ 15 nodes، (2) أول host-to-host protocol وهو NCP، (3) أول برنامج E-mail (Ray Tomlinson)."], ["مين صاغ مصطلح Internetting؟ وليه فصلوا IP وطوروا UDP؟", "Cerf & Kahn (1974). فصلوا IP للـ forwarding وطوروا UDP للخدمات السريعة غير الموثوقة زي packetized voice."], ["إيه العلاقة بين ALOHA (1970) و Ethernet (1976)؟", "ALOHA (Abramson) كان أول multiple-access protocol بالراديو؛ وبنى عليه Metcalfe & Boggs بروتوكول Ethernet السلكي (أساس PC LANs)."], ["إيه اللي حصل يوم 1 يناير 1983 (Flag Day — RFC 801)؟", "التحوّل الرسمي الإجباري لجميع أجهزة ARPAnet من NCP إلى TCP/IP في يوم واحد!"], ["ليه مشروع Minitel الفرنسي مشهور في تاريخ الشبكات؟", "شبكة X.25 حكومية وزّعت أجهزة مجانية سنة 1984، ودخلت البيوت الفرنسية قبل 10 سنين من سماع أغلب الأمريكان بالإنترنت!"], ["إيه الـ 4 مكونات الأساسية للويب (World Wide Web) ومين اخترعها وفين؟", "HTML + HTTP + Web server + Browser — اخترعها Tim Berners-Lee في CERN (1989–1991)."], ["إيه الـ 4 Killer Apps بنهاية التسعينيات؟ ومين كسب Browser War 1996؟", "E-mail • The Web • Instant Messaging • P2P MP3s (Napster). وكسبت Microsoft حرب المتصفحات ضد Netscape."], ["إيه حدث 2011 التاريخي؟ وإزاي Google/Microsoft بتجيب البحث فوري؟", "في 2011 تخطت الأجهزة اللاسلكية السلكية. وجوجل/مايكروسوفت بتستخدم شبكات خاصة + Direct Peering مع lower-tier ISPs لتخطي الإنترنت العام!"]], "questions": [{"id": "Q01", "era": "1.7.1", "type": "MCQ", "stem": "Why did timeshared computer users need packet switching instead of circuit switching?", "options": ["A. Voice is bursty while computers send at a constant rate", "B. Computer traffic is bursty (active bursts followed by idle periods), while voice is constant-rate", "C. Circuit switching only works wirelessly", "D. Computers cannot use copper cables"], "ans": 1, "exp": "الصوت constant rate فيناسبه Circuit Switching، أما الكمبيوتر فـ bursty فاحتاج Packet Switching."}, {"id": "Q02", "era": "1.7.1", "type": "MCQ", "stem": "Which three research institutions independently laid the foundations for packet switching?", "options": ["A. MIT (Kleinrock), Rand (Baran), and NPL (Davies & Scantlebury)", "B. Google, Microsoft, and Amazon", "C. Cisco, Yahoo, and Netscape", "D. IBM, CERN, and France Telecom"], "ans": 0, "exp": "المؤسسات الثلاث: MIT (Kleinrock)، و Rand (Baran)، و NPL في بريطانيا (Davies & Scantlebury)."}, {"id": "Q03", "era": "1.7.1", "type": "MCQ", "stem": "By the end of 1969, how many IMP nodes were on ARPAnet, and which university received the first one?", "options": ["A. 15 nodes; MIT", "B. 4 nodes; UCLA (followed by SRI, UC Santa Barbara, and Univ. of Utah)", "C. 200 nodes; Stanford", "D. 100 nodes; CERN"], "ans": 1, "exp": "بنهاية 1969 كانت ARPAnet مكونة من 4 عقد (IMPs) وأولها في UCLA."}, {"id": "Q04", "era": "1.7.1", "type": "MCQ", "stem": "By 1972, ARPAnet reached ~15 nodes, ran its first host-to-host protocol (____), and got the first e-mail program written by ____.", "options": ["A. TCP/IP; Tim Berners-Lee", "B. NCP; Ray Tomlinson", "C. HTTP; Marc Andreessen", "D. DNS; Vinton Cerf"], "ans": 1, "exp": "عام 1972: ≈ 15 nodes + بروتوكول NCP + أول برنامج E-mail كتبه Ray Tomlinson."}, {"id": "Q05", "era": "1.7.2", "type": "MCQ", "stem": "Who pioneered DARPA's 'network of networks' architecture (1974) and coined the term 'internetting'?", "options": ["A. Vinton Cerf and Robert Kahn", "B. Metcalfe and Boggs", "C. Paul Baran and Donald Davies", "D. Ray Tomlinson and Lawrence Roberts"], "ans": 0, "exp": "Vinton Cerf و Robert Kahn (1974) برعاية DARPA هم روّاد الـ internetting."}, {"id": "Q06", "era": "1.7.2", "type": "MCQ", "stem": "Why was IP separated out of early TCP and why was UDP created by the end of the 1970s?", "options": ["A. To separate forwarding (IP) and support fast, unreliable transport (UDP) for apps like packetized voice", "B. Because early TCP could not send text", "C. To replace Ethernet", "D. To run France's Minitel"], "ans": 0, "exp": "Early TCP كان يجمع التوصيل الموثوق + الـ forwarding؛ فتم فصل IP وتطوير UDP لتطبيقات زي packetized voice."}, {"id": "Q07", "era": "1.7.2", "type": "MCQ", "stem": "Which protocol by Norman Abramson (1970) was the FIRST multiple-access protocol, and what wire-based LAN protocol did Metcalfe & Boggs (1976) build on it?", "options": ["A. ALOHA → Ethernet", "B. NCP → TCP", "C. X.25 → DNS", "D. HTTP → HTML"], "ans": 0, "exp": "ALOHA (راديو في هاواي) هو أول multiple-access protocol، وبنى عليه Metcalfe & Boggs بروتوكول Ethernet."}, {"id": "Q08", "era": "1.7.2", "type": "TF", "stem": "TCP/IP was BOTH conceptually designed AND officially deployed as the mandatory ARPAnet standard by the end of the 1970s.", "options": ["True", "False"], "ans": 1, "exp": "غلط (False)! ثلاثي TCP/UDP/IP كان جاهزاً مفاهيمياً بنهاية السبعينيات، لكن الإطلاق الرسمي الإجباري حصل يوم 1 يناير 1983."}, {"id": "Q09", "era": "1.7.3", "type": "MCQ", "stem": "What happened on January 1, 1983 — the famous 'flag day event' [RFC 801]?", "options": ["A. The World Wide Web launched at CERN", "B. All ARPAnet hosts were required to switch from NCP to TCP/IP on that day", "C. Wireless devices surpassed wired devices", "D. NSFNET was shut down"], "ans": 1, "exp": "يوم Flag Day (1 يناير 1983 — RFC 801): تحوّل إجباري لجميع أجهزة ARPAnet من NCP إلى TCP/IP."}, {"id": "Q10", "era": "1.7.3", "type": "MCQ", "stem": "Between the end of the 1970s and the end of the 1980s, connected hosts grew from ____ to ____, boosted by university networks like BITNET, CSNET, and NSFNET.", "options": ["A. 15 → 200", "B. 200 → 100,000", "C. 1,000 → 5,000", "D. 100,000 → 1,000,000"], "ans": 1, "exp": "نهاية السبعينيات ≈ 200 host ← نهاية الثمانينيات 100,000 host (بفضل BITNET و CSNET و NSFNET 1986)."}, {"id": "Q11", "era": "1.7.3", "type": "MCQ", "stem": "Which 1980s system maps a human-readable name (e.g., gaia.cs.umass.edu) to its 32-bit IP address, and what was added to TCP in the late 1980s?", "options": ["A. DNS; host-based congestion control (Jacobson)", "B. NCP; video streaming", "C. Minitel; Ethernet", "D. HTTP; 5G wireless"], "ans": 0, "exp": "الـ DNS يربط الاسم بـ 32-bit IP، وأُضيف لـ TCP ميزة host-based congestion control في أواخر الثمانينيات."}, {"id": "Q12", "era": "1.7.3", "type": "TF", "stem": "France's Minitel (based on X.25, with free terminals in 1984) reached French homes 10 years before most Americans had heard of the Internet.", "options": ["True", "False"], "ans": 0, "exp": "صح (True)! Minitel الفرنسي سبق أمريكا بـ 10 سنين كاملة."}, {"id": "Q13", "era": "1.7.4", "type": "MCQ", "stem": "Where did Tim Berners-Lee invent the World Wide Web (1989–1991), and what were its FOUR key components?", "options": ["A. At CERN; HTML, HTTP, a Web server, and a browser", "B. At MIT; TCP, UDP, IP, and DNS", "C. At UCLA; Cable, DSL, FTTH, and 5G", "D. At Rand; E-mail, Chat, MP3, and Video"], "ans": 0, "exp": "في CERN (1989–1991) طوّر Berners-Lee المكونات الـ 4 للويب: HTML + HTTP + Web server + Browser."}, {"id": "Q14", "era": "1.7.4", "type": "TF", "stem": "In 1991 NSFNET lifted commercial-use restrictions, and in 1995 it was decommissioned as commercial ISPs took over backbone traffic.", "options": ["True", "False"], "ans": 0, "exp": "صح (True)! بعد توقف ARPAnet، فُتحت NSFNET للتجارة في 1991 وأُغلقت في 1995 لتتولى Commercial ISPs العمود الفقري."}, {"id": "Q15", "era": "1.7.4", "type": "MCQ", "stem": "In 1996, who entered the browser market triggering the 'browser war' against Netscape, and who won?", "options": ["A. Google — Google won", "B. Microsoft — Microsoft won a few years later", "C. Yahoo — Netscape won", "D. Amazon — Amazon won"], "ans": 1, "exp": "دخلت Microsoft في 1996 واشتعلت Browser War ضد Netscape وفازت بها Microsoft."}, {"id": "Q16", "era": "1.7.4", "type": "MCQ", "stem": "Which of the following was NOT one of the 1990s 'four killer applications'?", "options": ["A. E-mail (attachments & Web-mail)", "B. The Web & Instant messaging (contact lists)", "C. P2P MP3 file sharing (pioneered by Napster)", "D. On-demand movie streaming via Netflix"], "ans": 3, "exp": "Netflix ظهر في الألفية الجديدة (1.7.5) مع انتشار الـ Broadband، مش في التسعينيات."}, {"id": "Q17", "era": "1.7.4", "type": "TF", "stem": "After the 2000–2001 Internet stock collapse, six big winners emerged: Microsoft, Cisco, Yahoo, eBay, Google, and Amazon.", "options": ["True", "False"], "ans": 0, "exp": "صح (True)! دي الشركات الستة الفائزة الكبرى بعد فقاعة 2000–2001."}, {"id": "Q18", "era": "1.7.5", "type": "MCQ", "stem": "In which landmark year did wireless devices connecting to the Internet surpass wired devices?", "options": ["A. 1995", "B. 2001", "C. 2011", "D. 1983"], "ans": 2, "exp": "في سنة 2011 تخطت الأجهزة اللاسلكية (iPhones, Androids, iPads) عدد الأجهزة السلكية لأول مرة!"}, {"id": "Q19", "era": "1.7.5", "type": "MCQ", "stem": "How do Google and Microsoft deliver search results and e-mail almost instantaneously?", "options": ["A. By running on 56 kbps NSFNET", "B. By deploying extensive private networks that connect global data centers and bypass the public Internet via direct peering with lower-tier ISPs", "C. By switching back to circuit switching", "D. By using NCP instead of TCP/IP"], "ans": 1, "exp": "عن طريق شبكاتهم الخاصة الضخمة وعمل direct peering مع lower-tier ISPs لتخطي زحمة الإنترنت العام."}, {"id": "Q20", "era": "1.7.5", "type": "TF", "stem": "Cloud providers (like Amazon EC2, Google App Engine, Microsoft Azure, and Alibaba Cloud) give apps both scalable computing/storage AND implicit access to their private networks.", "options": ["True", "False"], "ans": 0, "exp": "صح (True)! السحابة توفر حوسبة وتخزين قابل للتوسع + وصول ضمني للشبكة الخاصة عالية الأداء."}]};
+    const APP_DATA = {"parts": [{"id": "p1", "tabTitle": "1. البداية (1961–1980)", "tabSub": "1.7.1 & 1.7.2 • 2 LABS", "labelEn": "PART 01 • 1961–1980", "titleEn": "Packet Switching, ARPAnet & Internetworking", "titleAr": "الجزء الأول: البداية من التليفون للـ Packet Switching، شبكة ARPAnet، ربط الشبكات (TCP/UDP/IP)، و Ethernet", "scope": "Sections 1.7.1 & 1.7.2 — Slides + Book (Balanced Full Depth)", "sections": [{"id": "sec-1-7-1", "code": "1.7.1", "era": "1961–1972", "titleEn": "The Development of Packet Switching (1961–1972)", "titleAr": "تطور الـ Packet Switching وبناء أول شبكة (ARPAnet)", "labId": "lab_circuit_packet", "cards": [{"id": "c1-1", "badge": "1961 – 1964", "title": "1. Why Packet Switching? (Constant Voice vs. Bursty Data) & The 3 Research Groups", "en": ["<strong>Telephone Era:</strong> In the early 1960s, the telephone network dominated using <strong>Circuit Switching</strong> — ideal because human voice flows at a <strong>constant rate</strong>.", "<strong>Timeshared Computers &amp; Bursty Traffic:</strong> Connecting timeshared computers for geographically distributed users created <strong>bursty traffic</strong> — short bursts of activity (sending a command) followed by idle pauses (waiting for or reading the reply).", "<strong>Packet Switching:</strong> Invented independently by <strong>3 unaware research groups</strong> as an <strong>efficient and robust</strong> alternative to circuit switching:", "• <strong>MIT (USA):</strong> <strong>Leonard Kleinrock</strong> (1961, 1964) — <em>first published work</em>; used <strong>Queuing Theory</strong> to prove packet switching works best for bursty traffic.", "• <strong>Rand Institute (USA, 1964):</strong> <strong>Paul Baran</strong> — investigated packet switching for <strong>secure voice over military networks</strong>.", "• <strong>NPL (England):</strong> <strong>Donald Davies</strong> &amp; <strong>Roger Scantlebury</strong> — independently developed packet switching concepts."], "ar": "\n                          <p class=\"card-story-p\">في أوائل الستينيات كانت <strong>شبكة التليفون الأرضي</strong> هي المسيطرة على العالم، وشغالة بنظام <strong>Circuit Switching</strong> (حجز خط/سلك كامل للمكالمة من أولها لآخرها). النظام ده ممتاز للتليفون لأن صوت الإنسان بيتنقل بـ <strong>معدل ثابت ومستمر (Constant Rate)</strong>.</p>\n                          <p class=\"card-story-p\">لكن لما ظهرت الكمبيوترات العملاقة اللي بتتشارك وقتها بين عدة مستخدمين (<strong>Timeshared Computers</strong>)، اكتشف العلماء إن بيانات الكمبيوتر <strong>متقطعة أو متفجرة (Bursty Traffic)</strong>: تبعت أمر للكمبيوتر في ثانية، وتقف ساكت دقيقة تقرأ الرد! لو حجزتلك سلك كامل زي التليفون هيبقى إهدار ضخم، ولو السلك اتقطع الاتصال يموت!</p>\n                          <p class=\"card-story-p\">ففي صدفة تاريخية، <strong>3 فرق بحثية بدون علم ببعض</strong> اخترعوا <strong>Packet Switching</strong> كبديل <strong>أكفأ وأقوى (Efficient &amp; Robust)</strong>: <strong>Leonard Kleinrock</strong> في <strong>MIT</strong> (أول بحث منشور، وأثبته رياضياً بـ <strong>Queuing Theory</strong>)، و<strong>Paul Baran</strong> في <strong>Rand</strong> (1964 — لصوت عسكري آمن)، و<strong>Donald Davies &amp; Roger Scantlebury</strong> في <strong>NPL</strong> بإنجلترا.</p>\n                          <div class=\"story-analogy\">💡 <strong>التشبيه السريع:</strong> <strong>Circuit Switching</strong> زي إنك تقفل شارع كامل عشان تنقل كرتونة واحدة. أما <strong>Packet Switching</strong> فزي إنك تقسم البضاعة لطرود صغيرة مرقّمة (Packets) تمشي على أي طريق فاضي مع طرود ناس تانية، ولو طريق اتقفل تلف من غيره!</div>\n                        ", "basmaga": ["الصوت = Constant Rate (Circuit) | بيانات الكمبيوتر = Bursty (Packet)", "MIT: Leonard Kleinrock (1961/64 — أول بحث منشور + Queuing Theory)", "Rand (1964): Paul Baran (صوت آمن عسكري) | NPL (إنجلترا): Davies & Scantlebury"]}, {"id": "c1-2", "badge": "1967 – 1972", "title": "2. ARPAnet Plan (1967), First 4 IMP Nodes (1969) & 1972 Breakthroughs", "en": ["<strong>ARPA Leadership &amp; Plan:</strong> <strong>J. C. R. Licklider</strong> and <strong>Lawrence Roberts</strong> (Kleinrock's colleagues at MIT) led ARPA's computer science program. <strong>Roberts (1967)</strong> published the overall plan for <strong>ARPAnet</strong> — the first packet-switched network and direct ancestor of today's Internet.", "<strong>Labor Day 1969 (First 4 Nodes):</strong> The first packet switch — called an <strong>IMP (Interface Message Processor)</strong> — was installed at <strong>UCLA</strong> under Kleinrock's supervision, followed shortly by <strong>SRI (Stanford Research Institute)</strong>, <strong>UC Santa Barbara</strong>, and the <strong>University of Utah</strong> (<strong>4 nodes</strong> by end of 1969).", "<strong>First Use Crashed!</strong> The very first network test — a <strong>remote login from UCLA to SRI</strong> — crashed the system.", "<strong>1972 Milestones:</strong> ARPAnet grew to <strong>~15 nodes</strong> and received its first public demonstration by <strong>Robert Kahn</strong>; the first host-to-host protocol <strong>NCP (Network-Control Protocol, RFC 001)</strong> was completed; and <strong>Ray Tomlinson</strong> wrote the <strong>first e-mail program</strong>."], "ar": "\n                          <p class=\"card-story-p\">الإنترنت اتولد بعقلية عملية («يلا نبنيها ونجربها»): اتنين من زملاء Kleinrock في MIT — <strong>J. C. R. Licklider</strong> و<strong>Lawrence Roberts</strong> — قادوا برنامج علوم الحاسب في وكالة <strong>ARPA</strong> الأمريكية، ونشر <strong>Roberts سنة 1967</strong> الخطة الكاملة لأول شبكة Packet-switched حقيقية: <strong>ARPAnet</strong> (الجد المباشر للإنترنت).</p>\n                          <p class=\"card-story-p\">في <strong>Labor Day سنة 1969</strong>، اتركّب أول راوتر/بدّال حزم (اسمه <strong>IMP — Interface Message Processor</strong>) في جامعة <strong>UCLA</strong> بإشراف Kleinrock، وبعده اتركّبت 3 أجهزة تانية في <strong>SRI</strong> و<strong>UC Santa Barbara</strong> و<strong>University of Utah</strong> (فبقوا <strong>4 عقد</strong> بنهاية 1969). والطريف إن أول محاولة <strong>Remote Login</strong> من UCLA إلى SRI وقّعت السيستم (عملت Crash)!</p>\n                          <p class=\"card-story-p\">بحلول <strong>1972</strong> حصلت 3 قفزات: (1) كبرت الشبكة لـ <strong>15 عقدة</strong> وعمل <strong>Robert Kahn</strong> أول عرض عام لها، (2) اكتمل أول بروتوكول تفاهم بين الأجهزة واسمه <strong>NCP (RFC 001)</strong> فبقى ممكن نكتب تطبيقات، (3) كتب <strong>Ray Tomlinson</strong> <strong>أول برنامج E-mail</strong> في التاريخ!</p>\n                        ", "basmaga": ["Licklider & Roberts قادوا ARPA ← خطة ARPAnet سنة 1967", "Labor Day 1969 (4 عقد IMP): UCLA • SRI • UCSB • Utah (وأول remote login عمل Crash!)", "1972: ≈15 nodes + عرض Robert Kahn العام + NCP (RFC 001) + أول E-mail (Ray Tomlinson)"]}]}, {"id": "sec-1-7-2", "code": "1.7.2", "era": "1972–1980", "titleEn": "Proprietary Networks and Internetworking (1972–1980)", "titleAr": "الشبكات المغلقة، ولادة ثلاثي TCP/UDP/IP، وثورة ALOHA ← Ethernet", "labId": "lab_internetworking", "cards": [{"id": "c2-1", "badge": "1972 – 1979", "title": "3. Stand-Alone Networks, Cerf & Kahn (“Internetting”) & Splitting Early TCP into TCP / IP / UDP", "en": ["<strong>Closed Networks Multiplied:</strong> Initial ARPAnet was a single closed network (you had to attach directly to an ARPAnet IMP). New stand-alone networks emerged: <strong>ALOHANet</strong> (Hawaii microwave), <strong>DARPA packet-satellite &amp; packet-radio</strong>, <strong>Telenet</strong> (BBN commercial), <strong>Cyclades</strong> (France — <strong>Louis Pouzin</strong>), time-sharing nets (<strong>Tymnet, GE</strong>), and <strong>IBM's SNA (1969–1974)</strong>.", "<strong>Internetting (1974):</strong> Under DARPA sponsorship, <strong>Vinton Cerf &amp; Robert Kahn</strong> pioneered an architecture for connecting networks together (<em>a network of networks</em>) and coined the term <strong>internetting</strong>.", "<strong>How TCP, IP &amp; UDP Split:</strong> Early TCP combined <strong>reliable in-sequence delivery (retransmission)</strong> AND <strong>forwarding functions</strong>. Recognizing the need for an <strong>unreliable, non-flow-controlled</strong> transport service for apps like <strong>packetized voice</strong>, engineers separated <strong>IP</strong> (forwarding) out of TCP and created <strong>UDP</strong>.", "<strong>Milestone:</strong> The three key Internet protocols — <strong>TCP, UDP, and IP</strong> — were <strong>conceptually in place by the end of the 1970s</strong>."], "ar": "\n                          <p class=\"card-story-p\">في البداية كانت <strong>ARPAnet</strong> شبكة مغلقة لوحدها؛ ولما نجحت، ظهرت شبكات مستقلة كتير زي: <strong>ALOHANet</strong> (في هاواي)، وشبكات <strong>DARPA</strong> للأقمار الصناعية والراديو، و<strong>Telenet</strong> (تجارية من BBN)، و<strong>Cyclades</strong> (الفرنسية بقيادة <strong>Louis Pouzin</strong>)، و<strong>Tymnet / GE</strong>، و<strong>IBM SNA</strong>. المشكلة إن كل شبكة كانت «جزيرة معزولة» مبتكلمش غيرها!</p>\n                          <p class=\"card-story-p\">فهنا جه العالمان <strong>Vinton Cerf &amp; Robert Kahn (1974)</strong> برعاية DARPA وصمموا معمارية لربط الشبكات دي ببعض («شبكة من الشبكات») وسمّوها <strong>Internetting</strong>. والنسخة الأولى من <strong>TCP</strong> كانت حاطة التوصيل الموثوق (إعادة الإرسال) مع وظيفة التوجيه/التمرير (Forwarding) في نفس البروتوكول!</p>\n                          <p class=\"card-story-p\">لكن لما احتاجوا ينقلوا <strong>الصوت في حزم (Packetized Voice)</strong> — واللي بيحتاج سرعة فورية بدون إعادة إرسال ولا flow control — <strong>فصلوا IP عن TCP</strong> عشان IP يتخصص في الـ Forwarding، و<strong>اخترعوا UDP</strong> للنقل السريع! وبنهاية السبعينيات كان الثلاثي <strong>TCP / UDP / IP</strong> جاهزاً من الناحية المفاهيمية.</p>\n                          <div class=\"story-analogy\">💡 <strong>التشبيه السريع:</strong> <strong>IP</strong> هو «العنوان والطرق» بين الشبكات • <strong>TCP</strong> زي «البريد المسجل بعلم الوصول» (موثوق للملفات) • <strong>UDP</strong> زي «المكالمة المباشرة» (سريع للصوت واللايف).</div>\n                        ", "basmaga": ["شبكات السبعينيات المستقلة: ALOHANet • Telenet (BBN) • Cyclades (Louis Pouzin) • IBM SNA", "Cerf & Kahn (1974) برعاية DARPA ← معمارية ربط الشبكات ومصطلح internetting", "الحاجة لـ packetized voice ← فصل IP (forwarding) عن Early TCP + تطوير UDP", "انتبه للفرق: TCP/UDP/IP جاهزة مفاهيمياً نهاية الـ 70s | التطبيق الرسمي: 1 يناير 1983!"]}, {"id": "c2-2", "badge": "1970 → 1976", "title": "4. Multiple-Access Revolution: Norman Abramson’s ALOHA → Metcalfe & Boggs’ Ethernet (PC LANs)", "en": ["<strong>ALOHA Protocol (1970):</strong> Developed by <strong>Norman Abramson</strong> in Hawaii for ALOHAnet (packet-based radio network). It was the <strong>first multiple-access protocol</strong>, letting distributed users share a single broadcast medium (a radio frequency).", "<strong>Ethernet Protocol (1976):</strong> <strong>Metcalfe &amp; Boggs</strong> built directly on Abramson's multiple-access work to invent <strong>Ethernet</strong> for <strong>wire-based shared broadcast networks</strong>.", "<strong>Motivation &amp; Legacy:</strong> Ethernet was motivated by the need to connect multiple <strong>PCs, printers, and shared disks</strong> — laying the foundation for today's <strong>PC LANs</strong>."], "ar": "\n                          <p class=\"card-story-p\">في نفس الوقت بعيداً عن DARPA، كان العالم <strong>Norman Abramson</strong> في جزر هاواي بيبني شبكة راديو اسمها <strong>ALOHAnet</strong>، واخترع سنة <strong>1970</strong> بروتوكول <strong>ALOHA</strong> — وهو تاريخياً <strong>أول Multiple-Access Protocol</strong> (يعني القواعد اللي بتنظم إزاي أكتر من جهاز يتشاركوا نفس القناة/تردد الراديو من غير ما يبوظوا إشارات بعض).</p>\n                          <p class=\"card-story-p\">بعدها بست سنين، جه <strong>Metcalfe &amp; Boggs (1976)</strong> وخدوا فكرة ALOHA وطبقوها على <strong>الأسلاك المشتركة</strong> فاخترعوا بروتوكول <strong>Ethernet</strong>! وكان دافعهم العملي وقتها بسيط جداً: ربط عدة <strong>أجهزة PC وطابعات (Printers) وأقراص مشتركة (Shared Disks)</strong> في نفس المكان — وبكده وضعوا الأساس لكل شبكات الـ <strong>PC LANs</strong> اللي بنستخدمها النهاردة!</p>\n                        ", "basmaga": ["Norman Abramson (1970): ALOHA = أول multiple-access protocol (راديو مشترك في هاواي)", "Metcalfe & Boggs (1976): بنوا على ALOHA لاختراع Ethernet (شبكة سلكية مشتركة)", "دافع Ethernet: ربط PCs + printers + shared disks ← أساس الـ PC LANs الحديثة"]}]}]}, {"id": "p2", "tabTitle": "2. الثمانينيات (1980–1990)", "tabSub": "1.7.3 • FLAG DAY & DNS", "labelEn": "PART 02 • 1980–1990", "titleEn": "A Proliferation of Networks: Universities, Flag Day, DNS & Minitel", "titleAr": "الجزء الثاني: الثمانينيات — القفزة لـ 100,000 جهاز، شبكات الجامعات، يوم الحسم 1983، الـ DNS، و Minitel", "scope": "Section 1.7.3 — Slides 130–131 + Book pp. 63–64 (Balanced Full Depth)", "sections": [{"id": "sec-1-7-3", "code": "1.7.3", "era": "1980–1990", "titleEn": "A Proliferation of Networks (1980–1990)", "titleAr": "تكاثر الشبكات وبناء العمود الفقري للإنترنت العام", "labId": "lab_flagday_dns", "cards": [{"id": "c3-1", "badge": "200 → 100,000", "title": "1. Host Explosion & The 3 University Networks (BITNET, CSNET, NSFNET)", "en": ["<strong>Explosive Growth:</strong> From <strong>~200 hosts</strong> on ARPAnet (end of 1970s) to <strong>100,000 hosts</strong> on the public Internet — a <strong>confederation of networks</strong> — by the end of the 1980s.", "<strong>BITNET:</strong> Provided <strong>e-mail and file transfers</strong> among universities in the US Northeast.", "<strong>CSNET (Computer Science Network):</strong> Formed to link university researchers who <strong>did not have access to ARPAnet</strong>.", "<strong>NSFNET (1986):</strong> Created for access to NSF-sponsored <strong>supercomputing centers</strong>. Started with a <strong>56 kbps</strong> backbone and upgraded to <strong>1.5 Mbps</strong> by the end of the 1980s, serving as the <strong>primary backbone</strong> linking regional networks."], "ar": "\n                          <p class=\"card-story-p\">في عقد واحد بس، قفز عدد الأجهزة المتصلة من <strong>200 جهاز</strong> (نهاية السبعينيات) إلى <strong>100,000 جهاز</strong> (نهاية الثمانينيات) في «اتحاد شبكات» (<strong>Confederation of Networks</strong>) شبه الإنترنت الحالي!</p>\n                          <p class=\"card-story-p\">والسبب الرئيسي في النمو ده كان <strong>3 شبكات جامعية</strong>: (1) <strong>BITNET</strong> للإيميل ونقل الملفات في جامعات شمال شرق أمريكا، (2) <strong>CSNET</strong> عشان تربط باحثي الجامعات اللي ملهمش وصول لـ ARPAnet، (3) والأهم: <strong>NSFNET سنة 1986</strong> اللي اتعملت للوصول لمراكز الـ Supercomputing — بدأت بسرعة <strong><code>56 kbps</code></strong> ووصلت <strong><code>1.5 Mbps</code></strong> بنهاية الثمانينيات وبقت <strong>العمود الفقري الأساسي (Primary Backbone)</strong> اللي بيربط الشبكات الإقليمية!</p>\n                        ", "basmaga": ["نهاية السبعينيات: ~200 host ← نهاية الثمانينيات: 100,000 host (confederation of networks)", "BITNET (إيميل وملفات شمال شرق أمريكا) • CSNET (باحثون بدون وصول لـ ARPAnet)", "NSFNET (1986): مراكز supercomputing • سرعتها: 56 kbps ← 1.5 Mbps (Primary Backbone)"]}, {"id": "c3-2", "badge": "1983 – LATE 80s", "title": "2. Flag Day (Jan 1, 1983), TCP Congestion Control (1988) & DNS", "en": ["<strong>January 1, 1983 — Flag Day Event (RFC 801):</strong> Official deployment of <strong>TCP/IP</strong> as the new standard host protocol for ARPAnet (replacing <strong>NCP</strong>). Because it was a <em>flag day event</em>, <strong>all hosts were required to switch over on that exact day</strong>.", "<strong>Host-Based Congestion Control (Late 1980s):</strong> Crucial extensions were added to TCP by <strong>Van Jacobson (1988)</strong> to implement <strong>host-based congestion control</strong> so hosts slow down when the network gets congested.", "<strong>DNS — Domain Name System (RFC 1034):</strong> Developed to map between a <strong>human-readable Internet name</strong> (e.g., <code>gaia.cs.umass.edu</code>) and its <strong>32-bit IP address</strong>."], "ar": "\n                          <p class=\"card-story-p\">في الثمانينيات اكتملت القطع النهائية لمعمارية الإنترنت الحديثة بـ 3 خطوات حاسمة:</p>\n                          <p class=\"card-story-p\"><strong>أولاً — يوم الحسم (Flag Day — 1 يناير 1983، RFC 801):</strong> تم الإعلان عن إطلاق <strong>TCP/IP</strong> رسمياً بدل <strong>NCP</strong>، وإجبار <strong>كل أجهزة ARPAnet</strong> على التحوّل في نفس اليوم (زي تغيير العملة الرسمية للبلد في يوم واحد — اللي ميتحولش ينفصل عن الشبكة!).</p>\n                          <p class=\"card-story-p\"><strong>ثانياً — التحكم في الزحام (Jacobson 1988):</strong> لما زاد العدد لعشرات الآلاف، الشبكة كانت بتتخنق! فضافوا لـ TCP ميزة <strong>Host-Based Congestion Control</strong> عشان جهازك يهدّي السرعة تلقائياً وقت الزحمة.</p>\n                          <p class=\"card-story-p\"><strong>ثالثاً — نظام DNS (RFC 1034):</strong> مستحيل تحفظ أرقام 100,000 جهاز! فالـ <strong>DNS</strong> اشتغل زي «دليل التليفون» على موبايلك: تكتب الاسم السهل (مثال السلايد: <code>gaia.cs.umass.edu</code>) وهو يترجمه لعنوان الـ <strong>32-bit IP</strong>!</p>\n                        ", "basmaga": ["1 يناير 1983 (Flag Day / RFC 801): تحوّل إجباري لجميع الأجهزة من NCP إلى TCP/IP", "أواخر الثمانينيات (Jacobson 1988): إضافة host-based congestion control لبروتوكول TCP", "DNS (RFC 1034): تحويل الاسم المقروء (gaia.cs.umass.edu) إلى 32-bit IP"]}, {"id": "c3-3", "badge": "FRANCE • 1984", "title": "3. Meanwhile in Europe: France’s Minitel Project (10 Years Ahead!)", "en": ["<strong>US vs. France:</strong> While ARPAnet was mostly a US effort, <strong>France</strong> launched the ambitious <strong>Minitel</strong> project in the early 1980s to bring data networking into <strong>everyone's home</strong>.", "<strong>Architecture:</strong> Sponsored by the <strong>French government</strong>, built on a public packet-switched network using the <strong>X.25 protocol suite</strong>, Minitel servers, and inexpensive terminals with built-in low-speed modems.", "<strong>1984 Boom &amp; Peak:</strong> Exploded in <strong>1984</strong> when the government gave away a <strong>free Minitel terminal</strong> to every French household that wanted one. Offered free sites (telephone directory) and paid private sites (<em>usage-based fee</em>), peaking in the mid-1990s at <strong>20,000+ services</strong> (from home banking to specialized research databases).", "<strong>Headline Fact:</strong> Minitel was in a large proportion of French homes <strong>10 years before</strong> most Americans had ever heard of the Internet."], "ar": "\n                          <p class=\"card-story-p\">في الوقت اللي كانت فيه ARPAnet مجهوداً أمريكياً داخل الجامعات والمعامل، عملت <strong>فرنسا</strong> مفاجأة ضخمة في أوائل الثمانينيات بمشروع <strong>Minitel</strong> لتوصيل شبكات البيانات لكل بيت فرنسي!</p>\n                          <p class=\"card-story-p\">المشروع كان برعاية <strong>الحكومة الفرنسية</strong>، شغال على شبكة <strong>X.25</strong> مع سيرفرات وجهاز طرفي رخيص فيه مودم بطيء مدمج. والانفجار الحقيقي حصل سنة <strong>1984</strong> لما الحكومة وزّعت <strong>جهاز Minitel مجاناً</strong> لكل بيت يطلبه! كان فيه خدمات مجانية (زي دليل التليفون) وخدمات خاصة برسوم حسب الاستخدام، ووصل لذروته منتصف التسعينيات بـ <strong>أكتر من 20,000 خدمة</strong> (من الـ Home Banking لقواعد الأبحاث) — فدخل البيوت الفرنسية <strong>قبل 10 سنين</strong> من سماع أغلب الأمريكان عن الإنترنت!</p>\n                        ", "basmaga": ["Minitel (الحكومة الفرنسية): شبكة X.25 + سيرفرات + طرفيات رخيصة بمودم بطيء", "1984: النجاح الضخم بسبب توزيع أجهزة مجانية لكل بيت فرنسي", "ذروة منتصف الـ 90s: > 20,000 خدمة (home banking وغيرها) • سبق أمريكا بـ 10 سنين!"]}]}]}, {"id": "p3", "tabTitle": "3. التسعينيات والألفية", "tabSub": "1.7.4 & 1.7.5 • 1 LAB", "labelEn": "PART 03 • 1990s – PRESENT", "titleEn": "The 1990s Web Explosion & The New Millennium", "titleAr": "الجزء الثالث: التسعينيات (الويب وحرب المتصفحات وفقاعة 2000) والألفية الجديدة (Broadband و 2011 والشبكات الخاصة والـ Cloud)", "scope": "Sections 1.7.4 & 1.7.5 — Slides 132–135 + Book pp. 64–66 (Balanced Full Depth)", "sections": [{"id": "sec-1-7-4", "code": "1.7.4", "era": "THE 1990s", "titleEn": "The Internet Explosion (The 1990s)", "titleAr": "التجارية، اختراع الويب في CERN، حرب المتصفحات، والـ 4 Killer Apps", "labId": null, "cards": [{"id": "c4-1", "badge": "1989 – 1995", "title": "1. End of ARPAnet/NSFNET, CERN World Wide Web & Mosaic → Netscape", "en": ["<strong>Commercialization:</strong> <strong>ARPAnet</strong> ceased to exist. In <strong>1991</strong>, <strong>NSFNET</strong> lifted its restrictions on commercial use; in <strong>1995</strong>, NSFNET was <strong>decommissioned</strong> and <strong>commercial ISPs</strong> carried backbone traffic.", "<strong>World Wide Web (CERN, 1989–1991):</strong> The main event of the 1990s — invented at <strong>CERN</strong> by <strong>Tim Berners-Lee</strong> based on earlier <strong>hypertext</strong> ideas from <strong>Vannevar Bush (1940s)</strong> and <strong>Ted Nelson (1960s / Xanadu)</strong>. Became the platform for search (Google, Bing), commerce (Amazon, eBay), and social networks (Facebook).", "<strong>4 Key Components of the Web:</strong> Developed by Berners-Lee &amp; associates: <strong>HTML</strong>, <strong>HTTP</strong>, a <strong>Web server</strong>, and a <strong>Browser</strong>.", "<strong>1993 → 1995 Surge:</strong> End of <strong>1993</strong>: ~<strong>200 Web servers</strong> + researchers building <strong>GUI browsers</strong>, notably <strong>Marc Andreessen &amp; Jim Clark</strong> founding <strong>Mosaic Communications</strong> (later <strong>Netscape</strong>). By <strong>1995</strong>: university students surfed daily on Netscape, and companies big &amp; small started <strong>Web commerce</strong>."], "ar": "\n                          <p class=\"card-story-p\">بدأت التسعينيات بتسليم الراية للقطاع التجاري: <strong>ARPAnet</strong> انتهت رسمياً، وفي <strong>1991</strong> رفعت <strong>NSFNET</strong> حظر الاستخدام التجاري، وفي <strong>1995</strong> أُخرجت من الخدمة وتولّى <strong>مقدمو الخدمة التجاريون (Commercial ISPs)</strong> تشغيل العمود الفقري.</p>\n                          <p class=\"card-story-p\">أما الحدث اللي فجّر شعبية الإنترنت فكان ظهور تطبيق <strong>World Wide Web (الويب)</strong>! اخترعه <strong>Tim Berners-Lee</strong> في <strong>CERN (1989–1991)</strong> مستلهماً أفكار الـ <strong>Hypertext</strong> القديمة من <strong>Vannevar Bush (الأربعينيات)</strong> و<strong>Ted Nelson (الستينيات)</strong>. وطوّر مع فريقه <strong>4 مكونات أساسية</strong>: <code>HTML</code> و <code>HTTP</code> و <code>Web Server</code> و <code>Browser</code>.</p>\n                          <p class=\"card-story-p\">بنهاية <strong>1993</strong> كان فيه حوالي <strong>200 سيرفر ويب</strong> فقط، وبدأ باحثون يطوروا متصفحات بواجهات رسومية (<strong>GUI</strong>) — أشهرهم <strong>Marc Andreessen &amp; Jim Clark</strong> اللي أسسوا <strong>Mosaic Communications</strong> (اللي بقت <strong>Netscape</strong>). وبحلول <strong>1995</strong> بقى طلبة الجامعات بيتصفحوا بـ Netscape يومياً وبدأت الشركات الكبيرة والصغيرة <strong>التجارة عبر الويب</strong>!</p>\n                          <div class=\"story-analogy\">💡 <strong>تشبيه المطعم لمكونات الويب الـ 4:</strong> <strong>HTML</strong> = شكل الطبق والصفحة • <strong>HTTP</strong> = الويتر اللي رايح جاي بالطلبات • <strong>Web Server</strong> = المطبخ اللي مخزّن الصفحات • <strong>Browser</strong> = الترابيزة اللي بتشوف عليها الصفحة! <em>(وتذكر: الإنترنت هو الطرق، أما الويب فهو تطبيق ماشي فوقها!)</em></div>\n                        ", "basmaga": ["ARPAnet انتهت • 1991: فتح NSFNET للتجارة • 1995: إغلاق NSFNET ← Commercial ISPs", "الويب: Tim Berners-Lee في CERN (1989–1991) — جذور Hypertext: Vannevar Bush & Ted Nelson", "4 مكونات للويب: HTML • HTTP • Web server • Browser", "1993: ~200 سيرفر + GUI (Marc Andreessen & Jim Clark: Mosaic → Netscape) • 1995: Netscape + تجارة"]}, {"id": "c4-2", "badge": "1996 – 2001", "title": "2. Browser War (1996), The 4 Killer Apps (Origins) & Dot-Com Crash (2000–2001)", "en": ["<strong>1996 Browser War:</strong> <strong>Microsoft</strong> started making browsers, igniting the famous <strong>browser war</strong> against <strong>Netscape</strong> — which <strong>Microsoft won</strong> a few years later.", "<strong>4 Killer Applications (End of 1990s):</strong> (1) <strong>E-mail</strong> (attachments &amp; Web-accessible mail), (2) <strong>The Web</strong> (browsing &amp; Internet commerce), (3) <strong>Instant Messaging</strong> (with contact lists), (4) <strong>Peer-to-Peer (P2P) file sharing of MP3s</strong> (pioneered by <strong>Napster</strong>).", "<strong>Who Created Them?</strong> Interestingly, the <strong>first two</strong> (E-mail &amp; Web) came from the <strong>research community</strong>, whereas the <strong>last two</strong> (IM &amp; Napster P2P) were created by <strong>young entrepreneurs</strong>.", "<strong>1995–2001 Financial Roller-Coaster &amp; Big Winners:</strong> Hundreds of startups went public (IPOs) valued in billions without real revenue → <strong>Internet stocks collapsed in 2000–2001</strong> and many shut down. Yet <strong>6 big winners</strong> emerged: <strong>Microsoft, Cisco, Yahoo, eBay, Google, and Amazon</strong>."], "ar": "\n                          <p class=\"card-story-p\">في <strong>1996</strong> دخلت <strong>Microsoft</strong> سوق المتصفحات فاشتعلت <strong>حرب المتصفحات (Browser War)</strong> ضد <strong>Netscape</strong>، وحسمتها <strong>Microsoft</strong> لصالحها بعدها بسنين قليلة.</p>\n                          <p class=\"card-story-p\">وبنهاية التسعينيات، كان الإنترنت شايل <strong>4 تطبيقات «قاتلة» (Killer Apps)</strong> خطفت العالم: <strong>(1) الإيميل</strong> (بالمرفقات والفتح من الويب)، <strong>(2) الويب</strong> (تصفح وتجارة)، <strong>(3) الرسائل الفورية</strong> (بقوائم أصدقاء)، <strong>(4) تبادل ملفات MP3 بنظام P2P</strong> (من جهاز لجهاز بدون سيرفر مركزي، بقيادة <strong>Napster</strong>). والمعلومة الذهبية في الكتاب: <strong>أول اتنين</strong> طلعوا من <strong>المجتمع البحثي</strong>، أما <strong>آخر اتنين</strong> فاخترعهم <strong>روّاد أعمال شباب</strong>!</p>\n                          <p class=\"card-story-p\">مالياً، فترة <strong>1995–2001</strong> كانت «قطار ملاهي»: شركات ناشئة اتقيّمت بمليارات في البورصة (IPOs) بدون أرباح ← فحصل <strong>انهيار أسهم الإنترنت (2000–2001)</strong> وقفل كتير منها، لكن صمد وطلع <strong>6 فائزين كبار</strong>: <strong>Microsoft, Cisco, Yahoo, eBay, Google, Amazon</strong>!</p>\n                        ", "basmaga": ["1996 Browser War: Netscape vs. Microsoft ← فازت Microsoft", "4 Killer Apps: (1-2 بحث علمي) E-mail + Web | (3-4 روّاد شباب) Instant Messaging + Napster P2P MP3", "2000–2001: انهيار فقاعة أسهم الإنترنت (بعد IPOs بمليارات بدون إيرادات)", "6 Big Winners: Microsoft • Cisco • Yahoo • eBay • Google • Amazon"]}]}, {"id": "sec-1-7-5", "code": "1.7.5", "era": "2000 – PRESENT", "titleEn": "The New Millennium (2000 – Present)", "titleAr": "الألفية الجديدة: الـ Broadband والفيديو، ثورة 2011 اللاسلكية، السوشيال، الشبكات الخاصة، والـ Cloud", "labId": "lab_millennium", "cards": [{"id": "c5-1", "badge": "BROADBAND & 2011", "title": "3. Home Broadband, The 3 Video Categories, WiFi 54 Mbps / 3G-4G & The 2011 Wireless Milestone", "en": ["<strong>Faster Infrastructure &amp; Home Broadband:</strong> Faster routers and higher transmission speeds in access networks &amp; backbones + aggressive home broadband deployment: <strong>Cable modems, DSL, Fiber to the Home (FTTH), and 5G fixed wireless</strong>.", "<strong>3 Video Application Categories:</strong> (1) <strong>User-generated video</strong> (YouTube), (2) <strong>On-demand streaming</strong> of movies/TV (Netflix), (3) <strong>Multi-person video conference</strong> (Skype, Facetime, Google Hangouts).", "<strong>High-Speed Wireless &amp; Location Apps:</strong> Ubiquitous public <strong>WiFi (54 Mbps and higher)</strong> + medium-speed <strong>3G &amp; 4G cellular (up to a few Mbps)</strong> enabled constant mobile connectivity AND new <strong>location-specific applications</strong>.", "<strong>2011 Landmark:</strong> The number of <strong>wireless devices</strong> connecting to the Internet <strong>surpassed wired devices in 2011</strong> — fueling hand-held computers (<strong>iPhones, Androids, iPads</strong>) with <em>constant and untethered access</em>."], "ar": "\n                          <p class=\"card-story-p\">مع الألفية الجديدة زادت سرعات الراوترات والـ Access والـ Backbones، وانتشر الإنترنت المنزلي السريع (<strong>Broadband</strong>) عبر 4 تقنيات: <strong>Cable modems</strong> و<strong>DSL</strong> و<strong>الألياف الضوئية للمنزل (FTTH)</strong> و<strong>5G fixed wireless</strong>. السرعة العالية دي هي اللي فتحت الباب لـ <strong>3 أنواع فيديو</strong> مكنش ممكن يشتغلوا في التسعينيات: فيديوهات المستخدمين (<strong>YouTube</strong>)، البث عند الطلب (<strong>Netflix</strong>)، ومكالمات الفيديو الجماعية (<strong>Skype, Facetime, Google Hangouts</strong>).</p>\n                          <p class=\"card-story-p\">وعلى مستوى اللاسلكي، انتشار الـ <strong>Public WiFi (سرعة 54 Mbps فأكثر)</strong> وشبكات <strong>3G و 4G (حتى بضعة Mbps)</strong> مخلّاناش بس أونلاين وإحنا بنتحرك، ده كمان أطلق <strong>تطبيقات الموقع الجغرافي (Location-Specific Applications)</strong>! وفي سنة <strong>2011</strong> حصلت العلامة الفارقة: <strong>تخطت الأجهزة اللاسلكية عدد الأجهزة السلكية لأول مرة</strong> مع ثورة الـ iPhones والـ Androids والـ iPads (اتصال مستمر وحر بدون أسلاك: <em>constant &amp; untethered</em>)!</p>\n                        ", "basmaga": ["Broadband (4): Cable • DSL • FTTH (Fiber) • 5G Fixed Wireless", "فيديو (3): YouTube (user-generated) • Netflix (on-demand) • Skype/Facetime/Hangouts", "اللاسلكي: Public WiFi (≥ 54 Mbps) + 3G/4G (بضعة Mbps) ← تطبيقات الموقع (Location-specific)", "2011: الأجهزة اللاسلكية تخطت السلكية (iPhones, Androids, iPads — constant & untethered)"]}, {"id": "c5-2", "badge": "SOCIAL, PEERING & CLOUD", "title": "4. Social Networks & APIs, Google/Microsoft Private Networks & Cloud Computing", "en": ["<strong>Online Social Networks &amp; APIs:</strong> <strong>Facebook, Instagram, Twitter, and WeChat</strong> (hugely popular in China) built massive people networks for messaging &amp; photo sharing; many users \"live\" inside them. Through their <strong>APIs</strong>, they also act as platforms for <strong>new networked applications and distributed games</strong>.", "<strong>Extensive Private Networks (Google &amp; Microsoft):</strong> Connect their globally distributed data centers AND <strong>bypass the public Internet</strong> as much as possible by <strong>peering directly with lower-tier ISPs</strong> → search results and e-mail feel <em>almost instantaneously</em> fast.", "<strong>The Cloud:</strong> E-commerce firms, companies, and <strong>universities</strong> (migrating <strong>e-mail &amp; Web hosting</strong>) run apps on <strong>Amazon's EC2, Google's Application Engine, Microsoft's Azure, and Alibaba Cloud</strong>.", "<strong>Dual Cloud Advantage:</strong> Cloud providers offer both (1) <strong>scalable computing &amp; storage</strong> AND (2) <strong>implicit access to their high-performance private networks</strong>."], "ar": "\n                          <p class=\"card-story-p\"><strong>1. الشبكات الاجتماعية و الـ APIs:</strong> منصات زي <strong>Facebook</strong> و<strong>Instagram</strong> و<strong>Twitter</strong> و<strong>WeChat</strong> (شعبي جداً في الصين) بقت عالم كامل للمراسلة ومشاركة الصور، وكمان من خلال الـ <strong>APIs</strong> بتاعتها بقت منصات تبني عليها تطبيقات شبكية و<strong>ألعاب موزعة (Distributed Games)</strong>.</p>\n                          <p class=\"card-story-p\"><strong>2. سر سرعة Google و Microsoft:</strong> بدل ما يسيبوا بياناتك تلف في زحمة الإنترنت العام، بنوا <strong>شبكاتهم الخاصة الضخمة</strong> لربط مراكز بياناتهم حول العالم وعمل <strong>ربط مباشر (Direct Peering)</strong> مع شركات الإنترنت المحلية (<strong>Lower-Tier ISPs</strong>) — فالنتايج بتوصلك <strong>في لمح البصر</strong> كأن السيرفر جوه جهازك!</p>\n                          <p class=\"card-story-p\"><strong>3. عصر السحابة (The Cloud):</strong> شركات التجارة الإلكترونية وحتى <strong>الجامعات</strong> (نقل الإيميل واستضافة المواقع) بقت تشغّل تطبيقاتها على <strong>Amazon EC2</strong> و<strong>Google Application Engine</strong> و<strong>Microsoft Azure</strong> و<strong>Alibaba Cloud</strong> — وده بيديهم ميزتين مع بعض: <strong>حوسبة وتخزين قابل للتوسع</strong> + <strong>وصول ضمني للشبكات الخاصة السريعة دي</strong>!</p>\n                        ", "basmaga": ["Social (Facebook, Instagram, Twitter, WeChat): messaging/photos + APIs للألعاب والتطبيقات الموزعة", "Google & MS Private Networks: تربط الـ data centers + bypass عبر direct peering مع lower-tier ISPs", "Cloud (4 منصات): Amazon EC2 • Google App Engine • MS Azure • Alibaba Cloud", "الشركات والجامعات في الـ Cloud: (1) scalable computing/storage + (2) implicit access للشبكة الخاصة!"]}]}]}], "timeline": [["1940s / 1960s", "1.7.4", "Vannevar Bush (الأربعينيات) و Ted Nelson (الستينيات/Xanadu) يضعون أفكار الـ Hypertext"], ["1961 – 1964", "1.7.1", "MIT (Leonard Kleinrock — أول بحث + Queuing Theory)، Rand (Paul Baran — صوت عسكري)، NPL (Davies & Scantlebury) يخترعون Packet Switching للبيانات الـ Bursty"], ["1967", "1.7.1", "Licklider & Roberts يقودان ARPA — و Lawrence Roberts ينشر خطة ARPAnet"], ["Labor Day 1969", "1.7.1", "تركيب أول IMP في UCLA ثم SRI و UC Santa Barbara و Univ. of Utah (4 عقد) — وأول remote login من UCLA لـ SRI عمل Crash!"], ["1970", "1.7.2", "Norman Abramson يطوّر ALOHAnet وبروتوكول ALOHA في هاواي (أول multiple-access protocol)"], ["1972", "1.7.1", "ARPAnet تصل ≈ 15 nodes + عرض عام لـ Robert Kahn + اكتمال NCP (RFC 001) + أول E-mail (Ray Tomlinson)"], ["Early–Mid 1970s", "1.7.2", "شبكات مستقلة: DARPA satellite/radio • Telenet (BBN) • Cyclades (Louis Pouzin) • Tymnet/GE • IBM SNA (1969–74)"], ["1974", "1.7.2", "Vinton Cerf & Robert Kahn (DARPA) يضعون معمارية «شبكة من الشبكات» ويصوغون مصطلح internetting"], ["1976", "1.7.2", "Metcalfe & Boggs يطورون Ethernet بناءً على ALOHA لربط PCs و printers و shared disks (أساس PC LANs)"], ["End of 1970s", "1.7.2–3", "فصل IP عن Early TCP وتطوير UDP (لأجل packetized voice) ← ثلاثي TCP/UDP/IP جاهز مفاهيمياً + ≈ 200 host على ARPAnet"], ["Jan 1, 1983", "1.7.3", "Flag Day Event (RFC 801): تحوّل رسمي إجباري لجميع أجهزة ARPAnet من NCP إلى TCP/IP"], ["1984 / 1986", "1.7.3", "1984: نجاح Minitel الفرنسي (X.25 + أجهزة مجانية، وصل 20,000+ خدمة) • 1986: إنشاء NSFNET (56 kbps → 1.5 Mbps) بجانب BITNET و CSNET"], ["Late 1980s", "1.7.3", "إضافة TCP host-based congestion control (Van Jacobson 1988) + تطوير DNS (RFC 1034) + وصول العدد إلى 100,000 host"], ["1989 – 1991", "1.7.4", "Tim Berners-Lee يخترع الويب في CERN (HTML/HTTP/Server/Browser) + توقّف ARPAnet + 1991 NSFNET ترفع الحظر التجاري"], ["1993 – 1995", "1.7.4", "1993: ~200 سيرفر ويب + Mosaic→Netscape (Andreessen & Clark) • 1995: إغلاق NSFNET (Commercial ISPs) + Netscape يومياً + تجارة إلكترونية"], ["1996", "1.7.4", "دخول Microsoft عالم المتصفحات واشتعال Browser War ضد Netscape (وفازت Microsoft)"], ["2000 – 2001", "1.7.4", "الـ 4 Killer Apps (بحث علمي vs روّاد شباب) + انهيار أسهم الإنترنت (Dot-Com Crash) + صمود الـ 6 Big Winners"], ["2000s+ & 2011", "1.7.5", "Broadband & 3 Video Apps • WiFi ≥ 54 Mbps & 3G/4G (Location Apps) • 2011 اللاسلكي يتخطى السلكي • Social APIs & WeChat • Private Peering • Cloud"]], "flashcards": [["ليه Circuit Switching كان مناسب للتليفون لكن الكمبيوتر احتاج Packet Switching؟", "لأن الصوت بمعدل ثابت (constant rate)، أما بيانات الكمبيوتر فمتقطعة (bursty: نشاط ثم سكون)."], ["مين الـ 3 فرق البحثية اللي أسست Packet Switching؟ وإيه ميزة كل واحد؟", "MIT (Leonard Kleinrock — أول بحث + Queuing Theory) • Rand (Paul Baran 1964 — صوت عسكري آمن) • NPL إنجلترا (Donald Davies & Roger Scantlebury)."], ["إيه اللي حصل في Labor Day 1969؟ وأول استخدام للشبكة نتيجته كانت إيه؟", "تركيب أول 4 عقد IMP (UCLA ثم SRI و UCSB و Utah). وأول remote login من UCLA إلى SRI عمل Crash للسيستم!"], ["إيه إنجازات سنة 1972 على ARPAnet بالأسماء؟", "وصلت ≈15 عقدة بعرض عام لـ Robert Kahn + بروتوكول NCP (RFC 001) + أول برنامج E-mail كتبه Ray Tomlinson."], ["إيه قصة انفصال IP وتطوير UDP من Early TCP؟ ومين صاغ internetting؟", "Cerf & Kahn (1974) صاغوا internetting. Early TCP جمع التوصيل الموثوق + الـ forwarding؛ فتم فصل IP واختراع UDP لخدمة تطبيقات زي packetized voice."], ["إيه العلاقة بين ALOHA (1970) و Ethernet (1976)؟", "ALOHA (Norman Abramson، هاواي) أول multiple-access بالراديو؛ بنى عليه Metcalfe & Boggs بروتوكول Ethernet السلكي لربط PCs و printers و shared disks (أساس PC LANs)."], ["إيه شبكات الجامعات الثلاث في الثمانينيات؟ وسرعة NSFNET اتطورت إزاي؟", "BITNET (إيميل وملفات Northeast) • CSNET (باحثون بدون ARPAnet) • NSFNET (1986 — supercomputing: بدأت 56 kbps ← وصلت 1.5 Mbps)."], ["إيه ثلاثية الثمانينيات المعمارية (1983، 1988، DNS)؟", "1 يناير 1983 Flag Day (RFC 801: NCP → TCP/IP) • Van Jacobson 1988 (TCP host-based congestion control) • DNS (RFC 1034: gaia.cs.umass.edu ↔ 32-bit IP)."], ["إيه سر نجاح Minitel الفرنسي سنة 1984؟ وسبق أمريكا بكام سنة؟", "شبكة X.25 حكومية وزّعت طرفيات مجانية في 1984 ووصلت > 20,000 خدمة — دخلت البيوت الفرنسية قبل 10 سنين من سماع أغلب الأمريكان بالإنترنت!"], ["مين اخترع الويب وفين؟ ومين أصحاب أفكار الـ Hypertext ومؤسسي Mosaic→Netscape؟", "Tim Berners-Lee في CERN (1989–1991) على أفكار Vannevar Bush (40s) و Ted Nelson (60s). ومؤسسو Mosaic→Netscape: Marc Andreessen & Jim Clark."], ["فرق الأصل بين أول 2 وآخر 2 من الـ 4 Killer Apps؟ ومين الـ 6 Big Winners؟", "E-mail و Web من المجتمع البحثي (research community)؛ IM و Napster P2P من روّاد أعمال شباب (young entrepreneurs). والـ 6 Winners: Microsoft, Cisco, Yahoo, eBay, Google, Amazon."], ["إيه سر سرعة Google/MS؟ وإيه الميزتين اللي الـ Cloud بتديهم للشركات والجامعات؟", "الشبكات الخاصة تعمل bypass للإنترنت العام بـ direct peering مع lower-tier ISPs. والـ Cloud (EC2, Google App Engine, Azure, Alibaba) تدي: (1) scalable computing/storage + (2) implicit access للشبكة الخاصة!"]], "questions": [{"id": "Q01", "era": "1.7.1", "type": "MCQ", "stem": "Why was circuit switching appropriate for telephone voice, whereas packet switching was needed for timeshared computer users?", "options": ["A. Voice is transmitted at a constant rate, whereas computer traffic is bursty (active bursts followed by idle periods)", "B. Voice is bursty, whereas computer traffic is constant-rate", "C. Telephone lines cannot carry electricity", "D. Packet switching was cheaper than radio waves only"], "ans": 0, "exp": "الصوت بيتنقل بمعدل ثابت (constant rate) فيناسبه Circuit Switching؛ أما بيانات الكمبيوتر فمتقطعة (bursty) فاحتاجت Packet Switching."}, {"id": "Q02", "era": "1.7.1", "type": "MCQ", "stem": "Which three independent research groups laid the foundations of packet switching, and who published the first work using queuing theory?", "options": ["A. MIT (Leonard Kleinrock — first published work, queuing theory), Rand (Paul Baran), and NPL in England (Donald Davies & Roger Scantlebury)", "B. Google, Microsoft, and Amazon — Tim Berners-Lee", "C. UCLA, Stanford, and CERN — Vinton Cerf", "D. IBM, Cisco, and BBN — Ray Tomlinson"], "ans": 0, "exp": "الـ 3 فرق المستقلة: MIT (Kleinrock — أول بحث منشور بـ queuing theory)، و Rand (Paul Baran 1964 للصوت العسكري)، و NPL (Davies & Scantlebury)."}, {"id": "Q03", "era": "1.7.1", "type": "MCQ", "stem": "Who published the 1967 overall plan for ARPAnet, and who co-led ARPA's computer science program with him?", "options": ["A. Lawrence Roberts & J. C. R. Licklider", "B. Marc Andreessen & Jim Clark", "C. Metcalfe & Boggs", "D. Vannevar Bush & Ted Nelson"], "ans": 0, "exp": "Lawrence Roberts (صاحب خطة ARPAnet سنة 1967) و J. C. R. Licklider قادوا برنامج علوم الحاسب في ARPA."}, {"id": "Q04", "era": "1.7.1", "type": "MCQ", "stem": "On Labor Day 1969, the first IMP packet switch was installed at ____, ARPAnet grew to ____ nodes by end of 1969, and the very first remote login (UCLA → SRI) ____.", "options": ["A. MIT; 15 nodes; sent the first e-mail", "B. UCLA; 4 nodes (UCLA, SRI, UC Santa Barbara, Univ. of Utah); crashed the system", "C. CERN; 200 nodes; opened the first webpage", "D. Hawaii; 2 nodes; launched Ethernet"], "ans": 1, "exp": "في Labor Day 1969 اتركّب أول IMP في UCLA ثم SRI و UCSB و Utah (4 عقد)، وأول remote login من UCLA لـ SRI عمل Crash!"}, {"id": "Q05", "era": "1.7.1", "type": "MCQ", "stem": "By 1972, ARPAnet reached ~15 nodes (demoed by ____), completed its first host-to-host protocol (____), and got the first e-mail program written by ____.", "options": ["A. Robert Kahn; NCP (RFC 001); Ray Tomlinson", "B. Lawrence Roberts; TCP/IP; Tim Berners-Lee", "C. Paul Baran; HTTP; Marc Andreessen", "D. Norman Abramson; DNS; Vinton Cerf"], "ans": 0, "exp": "ثلاثية 1972: ≈15 عقدة بعرض عام من Robert Kahn + اكتمال NCP (RFC 001) + أول E-mail كتبه Ray Tomlinson."}, {"id": "Q06", "era": "1.7.1", "type": "TF", "stem": "Packet switching was invented as an efficient and robust alternative to circuit switching.", "options": ["True", "False"], "ans": 0, "exp": "صح (True) — Packet Switching أكفأ في استغلال الخط (efficient) ويتحمل قطع المسارات (robust)."}, {"id": "Q07", "era": "1.7.2", "type": "TF", "stem": "The initial ARPAnet was already an open network that any stand-alone network could talk to without attaching to an ARPAnet IMP.", "options": ["True", "False"], "ans": 1, "exp": "غلط (False) — ARPAnet الأولية كانت شبكة واحدة مغلقة (single, closed network) تشترط الاتصال بـ ARPAnet IMP."}, {"id": "Q08", "era": "1.7.2", "type": "MCQ", "stem": "Which 1970s stand-alone packet-switching network was French (pioneered by Louis Pouzin), and which was a BBN commercial network based on ARPAnet?", "options": ["A. Cyclades (French, Louis Pouzin) and Telenet (BBN commercial)", "B. Minitel and BITNET", "C. ALOHANet and IBM SNA", "D. NSFNET and CSNET"], "ans": 0, "exp": "Cyclades هي الشبكة الفرنسية لـ Louis Pouzin، و Telenet هي الشبكة التجارية لشركة BBN."}, {"id": "Q09", "era": "1.7.2", "type": "MCQ", "stem": "Who pioneered the DARPA-sponsored 'network of networks' architecture (1974) and coined the term 'internetting'?", "options": ["A. Vinton Cerf and Robert Kahn", "B. Metcalfe and Boggs", "C. Leonard Kleinrock and Paul Baran", "D. Marc Andreessen and Jim Clark"], "ans": 0, "exp": "Vinton Cerf و Robert Kahn (1974) برعاية DARPA وضعوا معمارية ربط الشبكات وصاغوا مصطلح internetting."}, {"id": "Q10", "era": "1.7.2", "type": "MCQ", "stem": "Why was IP separated out of early TCP and why was UDP developed by the end of the 1970s?", "options": ["A. Early TCP combined reliable retransmission with forwarding; needing an unreliable, non-flow-controlled service (e.g., packetized voice) led to separating IP and creating UDP", "B. Early TCP could not send e-mails", "C. Because France mandated X.25 in America", "D. Because Ethernet only works with UDP"], "ans": 0, "exp": "Early TCP كان يدمج التوصيل الموثوق مع الـ forwarding؛ والحاجة لخدمة سريعة غير موثوقة زي packetized voice أدت لفصل IP واختراع UDP."}, {"id": "Q11", "era": "1.7.2", "type": "MCQ", "stem": "Norman Abramson's ____ (1970, Hawaii) was the first multiple-access protocol, upon which Metcalfe & Boggs (1976) built ____ for connecting PCs, printers, and shared disks.", "options": ["A. ALOHA → Ethernet (foundation of PC LANs)", "B. NCP → TCP/IP", "C. X.25 → Minitel", "D. HTTP → Netscape"], "ans": 0, "exp": "ALOHA (أول multiple-access بالراديو في هاواي) بنى عليه Metcalfe & Boggs بروتوكول Ethernet السلكي كأساس للـ PC LANs."}, {"id": "Q12", "era": "1.7.2", "type": "TF", "stem": "TCP/IP was BOTH conceptually designed AND officially deployed as the mandatory ARPAnet standard by the end of the 1970s.", "options": ["True", "False"], "ans": 1, "exp": "غلط (False)! ثلاثي TCP/UDP/IP كان جاهزاً مفاهيمياً بنهاية السبعينيات، لكن الإطلاق الرسمي الإجباري حصل يوم 1 يناير 1983 (Flag Day)."}, {"id": "Q13", "era": "1.7.3", "type": "MCQ", "stem": "From the end of the 1970s to the end of the 1980s, connected hosts grew from ~____ to ____, boosted by BITNET, CSNET, and NSFNET.", "options": ["A. 15 → 200", "B. 200 → 100,000", "C. 1,000 → 5,000", "D. 100,000 → 1,000,000"], "ans": 1, "exp": "نهاية السبعينيات ≈ 200 host ← نهاية الثمانينيات 100,000 host على الإنترنت العام (confederation of networks)."}, {"id": "Q14", "era": "1.7.3", "type": "MCQ", "stem": "Which 1980s university network linked researchers lacking ARPAnet access, and what backbone speeds did NSFNET (1986) grow from and to?", "options": ["A. CSNET; NSFNET grew from 56 kbps to 1.5 Mbps", "B. BITNET; NSFNET grew from 1 Mbps to 54 Mbps", "C. Minitel; NSFNET stayed at 10 kbps", "D. Telenet; NSFNET started at 100 Mbps"], "ans": 0, "exp": "CSNET ربطت الباحثين اللي ملهمش وصول لـ ARPAnet، و NSFNET (1986) بدأت بـ 56 kbps ووصلت 1.5 Mbps بنهاية العقد."}, {"id": "Q15", "era": "1.7.3", "type": "MCQ", "stem": "What happened on January 1, 1983 — documented in RFC 801 as a 'flag day event'?", "options": ["A. The World Wide Web launched at CERN", "B. Official deployment of TCP/IP replacing NCP on ARPAnet, requiring ALL hosts to transfer over on that day", "C. First e-mail was sent by Ray Tomlinson", "D. France launched Minitel"], "ans": 1, "exp": "يوم Flag Day (1 يناير 1983 — RFC 801): تحوّل إجباري لجميع أجهزة ARPAnet من NCP إلى TCP/IP في نفس اليوم."}, {"id": "Q16", "era": "1.7.3", "type": "MCQ", "stem": "What major extension did Van Jacobson (1988) add to TCP in the late 1980s, and what did DNS (RFC 1034) provide?", "options": ["A. Host-based congestion control; DNS mapped human-readable names (e.g., gaia.cs.umass.edu) to 32-bit IP addresses", "B. Video streaming; DNS replaced TCP", "C. HTML pages; DNS built Ethernet", "D. X.25 modems; DNS replaced ARPAnet"], "ans": 0, "exp": "أضاف Jacobson (1988) التحكم في الزحام (host-based congestion control) لـ TCP، وطوروا DNS لترجمة الاسم المقروء لـ 32-bit IP."}, {"id": "Q17", "era": "1.7.3", "type": "MCQ", "stem": "Which protocol suite powered France's Minitel, what sparked its huge 1984 boom, and how many services did it reach at its mid-1990s peak?", "options": ["A. X.25; free Minitel terminals given away to French households in 1984; 20,000+ services", "B. TCP/IP; free smartphones; 200 services", "C. Ethernet; Microsoft browsers; 1,000 services", "D. ALOHA; satellite dishes; 500 services"], "ans": 0, "exp": "Minitel اشتغل على X.25، ونجح بقوة في 1984 بتوزيع طرفيات مجانية لكل بيت، ووصل لأكتر من 20,000 خدمة!"}, {"id": "Q18", "era": "1.7.3", "type": "TF", "stem": "Minitel was in a large proportion of French homes 10 years before most Americans had ever heard of the Internet.", "options": ["True", "False"], "ans": 0, "exp": "صح (True) — سبق Minitel الأمريكيين بـ 10 سنين كاملة في دخول البيوت."}, {"id": "Q19", "era": "1.7.4", "type": "MCQ", "stem": "What happened to ARPAnet and NSFNET in the early-to-mid 1990s?", "options": ["A. ARPAnet ceased to exist; NSFNET lifted commercial-use restrictions in 1991 and was decommissioned in 1995 as commercial ISPs carried backbone traffic", "B. ARPAnet bought Microsoft; NSFNET upgraded to 5G", "C. Both switched back to NCP", "D. Both merged into France's Minitel"], "ans": 0, "exp": "توقّفت ARPAnet عن الوجود، ورفعت NSFNET الحظر التجاري في 1991 ثم أُغلقت في 1995 لتتولى Commercial ISPs العمود الفقري."}, {"id": "Q20", "era": "1.7.4", "type": "MCQ", "stem": "Where and when did Tim Berners-Lee invent the Web, what were its 4 key components, and whose earlier hypertext ideas inspired it?", "options": ["A. At CERN (1989–1991); HTML, HTTP, Web server, Browser; Vannevar Bush (1940s) & Ted Nelson (1960s)", "B. At MIT (1967); TCP, UDP, IP, DNS; Kleinrock & Baran", "C. At UCLA (1983); Cable, DSL, FTTH, 5G; Cerf & Kahn", "D. At Rand (1996); E-mail, Chat, MP3, Video; Metcalfe & Boggs"], "ans": 0, "exp": "اخترع Berners-Lee الويب في CERN (1989–1991) بمكوناته الـ 4 (HTML, HTTP, Web server, Browser) بناءً على أفكار Hypertext لـ Vannevar Bush و Ted Nelson."}, {"id": "Q21", "era": "1.7.4", "type": "MCQ", "stem": "Which two pioneers formed Mosaic Communications (later Netscape) around 1993 when ~200 Web servers existed?", "options": ["A. Marc Andreessen and Jim Clark", "B. Vinton Cerf and Robert Kahn", "C. Ray Tomlinson and Lawrence Roberts", "D. Bob Metcalfe and David Boggs"], "ans": 0, "exp": "Marc Andreessen و Jim Clark أسّسا Mosaic Communications التي أصبحت Netscape Communications."}, {"id": "Q22", "era": "1.7.4", "type": "MCQ", "stem": "In 1996, who entered the browser market triggering the 'browser war' against Netscape, and who won?", "options": ["A. Google — Google won", "B. Microsoft — Microsoft won a few years later", "C. Yahoo — Netscape won", "D. Amazon — Amazon won"], "ans": 1, "exp": "دخلت Microsoft في 1996 فاشتعلت Browser War ضد Netscape وانتصرت Microsoft بعدها بسنوات قليلة."}, {"id": "Q23", "era": "1.7.4", "type": "MCQ", "stem": "Which pair correctly matches the origin of the 1990s 'four killer applications'?", "options": ["A. First two (E-mail, The Web) came from the research community; last two (Instant Messaging, P2P MP3/Napster) came from young entrepreneurs", "B. All four came from Microsoft", "C. Netflix and YouTube were the first two killer apps of the 1990s", "D. All four came from France's Minitel"], "ans": 0, "exp": "أول تطبيقين (E-mail و Web) من المجتمع البحثي (research community)، وآخر تطبيقين (IM و Napster P2P) من روّاد أعمال شباب (young entrepreneurs)!"}, {"id": "Q24", "era": "1.7.4", "type": "MCQ", "stem": "After the 2000–2001 Internet stock collapse (following billions-valued IPOs without revenue), which SIX companies emerged as big winners?", "options": ["A. Microsoft, Cisco, Yahoo, eBay, Google, and Amazon", "B. Facebook, Instagram, Twitter, WeChat, Netflix, and YouTube", "C. MIT, Rand, NPL, ARPAnet, Minitel, and Netscape", "D. Skype, Facetime, Hangouts, Napster, Tymnet, and GE"], "ans": 0, "exp": "الـ 6 Big Winners بعد انهيار أسهم الإنترنت (2000–2001): Microsoft, Cisco, Yahoo, eBay, Google, Amazon."}, {"id": "Q25", "era": "1.7.5", "type": "MCQ", "stem": "Home broadband (Cable, DSL, FTTH, and 5G fixed wireless) enabled which three categories of video applications?", "options": ["A. User-generated video (YouTube), on-demand streaming (Netflix), and multi-person video conference (Skype, Facetime, Google Hangouts)", "B. Text-only e-mail, NCP, and Minitel", "C. Napster MP3 sharing only", "D. Analog circuit-switched voice only"], "ans": 0, "exp": "الـ Broadband فتح الباب للأنواع الثلاثة من الفيديو: YouTube (user-generated)، و Netflix (on-demand)، و Skype/Facetime/Hangouts (video conference)."}, {"id": "Q26", "era": "1.7.5", "type": "MCQ", "stem": "High-speed public WiFi (____) and 3G/4G cellular (up to a few Mbps) enabled mobile connectivity and ____, and wireless devices surpassed wired devices in ____.", "options": ["A. 54 Mbps and higher; location-specific applications; 2011", "B. 56 kbps; NCP terminals; 1983", "C. 1.5 Mbps; Minitel banking; 1995", "D. 10 kbps; circuit switching; 2001"], "ans": 0, "exp": "Public WiFi بسرعة 54 Mbps فأكثر + 3G/4G مكّنت تطبيقات الموقع الجغرافي (location-specific apps)، وفي 2011 تخطت الأجهزة اللاسلكية السلكية!"}, {"id": "Q27", "era": "1.7.5", "type": "MCQ", "stem": "Which social network is specifically highlighted as 'hugely popular in China', and what do social networks enable through their APIs?", "options": ["A. WeChat; platforms for new networked applications and distributed games", "B. Napster; 56 kbps routing", "C. Minitel; X.25 modems", "D. Yahoo; browser wars"], "ans": 0, "exp": "WeChat مشهور جداً في الصين، والشبكات الاجتماعية عبر الـ APIs تخلق منصات لتطبيقات شبكية جديدة وألعاب موزعة (distributed games)."}, {"id": "Q28", "era": "1.7.5", "type": "MCQ", "stem": "How do Google and Microsoft deliver search results and e-mail almost instantaneously?", "options": ["A. By deploying extensive private networks that connect global data centers and bypass the public Internet via direct peering with lower-tier ISPs", "B. By running exclusively on the 1972 NCP protocol", "C. By limiting users to 15 nodes", "D. By using circuit switching"], "ans": 0, "exp": "عن طريق شبكاتهم الخاصة الضخمة لربط الـ data centers وعمل direct peering مع lower-tier ISPs لتخطي الإنترنت العام."}, {"id": "Q29", "era": "1.7.5", "type": "MCQ", "stem": "Which four cloud platforms are cited across the slides and textbook for running e-commerce, company, and university apps?", "options": ["A. Amazon's EC2, Google's Application Engine, Microsoft's Azure, and Alibaba Cloud", "B. Netscape, Mosaic, Napster, and Minitel", "C. BITNET, CSNET, NSFNET, and Cyclades", "D. Skype, Facetime, Hangouts, and WeChat"], "ans": 0, "exp": "المنصات الأربعة: Amazon's EC2 و Google's Application Engine و Microsoft's Azure و Alibaba Cloud."}, {"id": "Q30", "era": "1.7.5", "type": "TF", "stem": "Beyond scalable computing and storage, cloud providers also give migrated company and university applications implicit access to their high-performance private networks.", "options": ["True", "False"], "ans": 0, "exp": "صح (True) — دي الميزة المزدوجة للـ Cloud: حوسبة وتخزين قابل للتوسع + وصول ضمني للشبكات الخاصة عالية الأداء!"}]};
 
-    const STORAGE_KEY = "net_history_clean_v1";
+    const STORAGE_KEY = "net_history_balanced_v1";
     let state = {
       theme: "light",
-      view: "story",
+      view: "p1",
       answers: {},
-      filter: "ALL",
+      qFilter: "ALL",
+      qSearch: "",
       fcIdx: 0,
       fcFlipped: false,
-      duaCount: 0
+      duaCount: 0,
+      labs: {
+        l1Mode: "packet", l1Broken: false,
+        l2Mode: "bridge", l2Scen: "file",
+        l3Tab: "flag", l3FlagOn: true, l3Dom: "gaia.cs.umass.edu",
+        l4Tab: "private", l4Year: 2011, l4Route: "private"
+      }
     };
 
     try {
@@ -1841,78 +1800,387 @@
         if (state.answers[q.id] !== undefined) { ans++; if (state.answers[q.id] === q.ans) ok++; }
       });
       const pill = document.getElementById("global-score-pill");
-      if (pill) pill.textContent = `QUIZ: ${ans} / ${total} ANSWERED  •  SCORE: ${ok}`;
+      if (pill) pill.textContent = `PROGRESS: ${ans} / ${total} ANSWERED  •  SCORE: ${ok}`;
     }
 
-    /* TAB 1: ALL 5 ERAS — CLEAN, CONCISE, COLLAPSIBLE STORY */
-    window.expandAllEras = function(openVal) {
-      document.querySelectorAll(".era-acc").forEach(d => { d.open = openVal; });
+    /* =========================================================================
+       4 FOCUSED INTERACTIVE VISUAL LABS (HIGH VALUE, ZERO CLUTTER)
+       ========================================================================= */
+    window.setLab = function(key, val, labId) {
+      state.labs[key] = val;
+      const slot = document.getElementById("lab-slot-" + labId);
+      if (slot) slot.innerHTML = renderLab(labId);
     };
 
-    function renderStoryView() {
+    function renderLab(id) {
+      if (id === "lab_circuit_packet") return buildLab1();
+      if (id === "lab_internetworking") return buildLab2();
+      if (id === "lab_flagday_dns") return buildLab3();
+      if (id === "lab_millennium") return buildLab4();
+      return "";
+    }
+
+    function buildLab1() {
+      const m = state.labs.l1Mode, brk = !!state.labs.l1Broken;
       return `
-        <div class="workspace">
-          <div class="reading-column">
-            <div class="chapter-banner">
-              <div class="chapter-banner-meta">SECTION 1.7 • STREAMLINED EDITION (SLIDES + ESSENTIAL BOOK FACTS ONLY)</div>
-              <h2>History of Computer Networking &amp; the Internet</h2>
-              <div class="banner-ar">الخلاصة المركّزة والنظيفة — الخمس حقب الزمنية بالترتيب بدون تعقيد ولا حشو!</div>
-              <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;">
-                <button class="btn-editorial primary" onclick="expandAllEras(true)">فتح كل الفصول</button>
-                <button class="btn-editorial" onclick="expandAllEras(false)">طيّ كل الفصول</button>
-              </div>
+        <div class="lab-card">
+          <div class="lab-header">
+            <span class="lab-title">VISUAL LAB 01 • CIRCUIT SWITCHING vs PACKET SWITCHING (CONSTANT vs BURSTY)</span>
+            <span class="lab-badge">${m==='circuit' ? (brk?'CALL DROPPED ✕':'RESERVED LINE') : (brk?'REROUTED! ROBUST ✓':'SHARED & EFFICIENT ✓')}</span>
+          </div>
+          <div class="lab-body">
+            <div class="lab-controls">
+              <button class="lab-btn ${m==='circuit'?'active':''}" onclick="setLab('l1Mode','circuit','lab_circuit_packet')">Circuit Switching (التليفون)</button>
+              <button class="lab-btn ${m==='packet'?'active':''}" onclick="setLab('l1Mode','packet','lab_circuit_packet')">Packet Switching (الكمبيوتر)</button>
+              <button class="lab-btn accent" onclick="setLab('l1Broken', ${!brk}, 'lab_circuit_packet')">${brk ? '↺ إصلاح السلك' : '✂️ جرّب قطع السلك'}</button>
             </div>
-
-            <div class="era-jump-bar">
-              ${APP_DATA.eras.map(e => `<a class="era-jump-pill" href="#${e.id}">${esc(e.code)}</a>`).join("")}
+            <div class="lab-stage">
+              ${m === "circuit" ? `
+                <svg viewBox="0 0 660 150" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="20" y="36" width="128" height="76" fill="var(--svg-secondary)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="84" y="68" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14" font-weight="700" fill="var(--svg-on-secondary)">VOICE CALL</text>
+                  <text x="84" y="90" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="11.5" fill="var(--svg-ink)">Constant Rate</text>
+                  ${brk ? `
+                    <line x1="148" y1="74" x2="312" y2="74" stroke="var(--svg-primary)" stroke-width="4" stroke-dasharray="6 4"/>
+                    <line x1="348" y1="74" x2="512" y2="74" stroke="var(--svg-primary)" stroke-width="4" stroke-dasharray="6 4"/>
+                    <rect x="225" y="48" width="210" height="52" fill="var(--svg-primary)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                    <text x="330" y="71" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14" font-weight="700" fill="var(--svg-on-primary)">✕ LINK CUT — SESSION DEAD!</text>
+                    <text x="330" y="90" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="11.5" fill="var(--svg-on-primary)">Cannot Reroute Around Failure</text>
+                  ` : `
+                    <line x1="148" y1="74" x2="512" y2="74" stroke="var(--svg-primary)" stroke-width="8" opacity="0.25"/>
+                    <line x1="148" y1="74" x2="512" y2="74" stroke="var(--svg-primary)" stroke-width="3"/>
+                    <rect x="216" y="48" width="228" height="52" fill="var(--svg-box)" stroke="var(--svg-stroke)" stroke-width="1.8"/>
+                    <text x="330" y="71" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14" font-weight="700" fill="var(--svg-primary)">100% DEDICATED LINE</text>
+                    <text x="330" y="90" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="11.5" fill="var(--svg-ink)">Wasted Capacity During Idle Pauses!</text>
+                  `}
+                  <rect x="512" y="36" width="128" height="76" fill="var(--svg-secondary)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="576" y="78" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14" font-weight="700" fill="var(--svg-on-secondary)">RECEIVER</text>
+                </svg>
+              ` : `
+                <svg viewBox="0 0 660 164" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="18" y="42" width="126" height="76" fill="var(--svg-secondary)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="81" y="72" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="13.5" font-weight="700" fill="var(--svg-on-secondary)">BURSTY DATA</text>
+                  <text x="81" y="94" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="13" font-weight="700" fill="var(--svg-primary)">[P1][P2][P3]</text>
+                  <path class="${brk?'':'flow-line fast'}" d="M 144 68 L 330 24 L 516 68" fill="none" stroke="${brk?'var(--svg-stroke)':'var(--svg-primary)'}" stroke-width="${brk?1.5:3}" stroke-dasharray="${brk?'4 6':'7 7'}"/>
+                  <rect x="255" y="8" width="150" height="30" fill="${brk?'var(--svg-box)':'var(--svg-primary)'}" stroke="var(--svg-stroke)" stroke-width="1.6"/>
+                  <text x="330" y="27" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="12" font-weight="700" fill="${brk?'var(--svg-primary)':'var(--svg-on-primary)'}">${brk?'✕ TOP LINK CUT':'ROUTE A: [P1][P3] ➔'}</text>
+                  <path class="flow-line fast" d="M 144 96 L 330 138 L 516 96" fill="none" stroke="var(--svg-accent)" stroke-width="3.2"/>
+                  <rect x="232" y="120" width="196" height="32" fill="var(--svg-accent)" stroke="var(--svg-stroke)" stroke-width="1.8"/>
+                  <text x="330" y="140" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="12.5" font-weight="700" fill="var(--svg-on-accent)">${brk?'✓ ALL PACKETS REROUTED!':'ROUTE B: [P2] + OTHER USERS ➔'}</text>
+                  <rect x="516" y="42" width="126" height="76" fill="var(--svg-primary)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="579" y="72" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="13.5" font-weight="700" fill="var(--svg-on-primary)">DESTINATION</text>
+                  <text x="579" y="94" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="12" fill="var(--svg-on-primary)">Reassembled ✓</text>
+                </svg>
+              `}
             </div>
-
-            ${APP_DATA.eras.map(e => `
-              <details class="era-acc" id="${e.id}" ${e.open ? "open" : ""}>
-                <summary class="era-acc-head">
-                  <div class="era-acc-title-wrap">
-                    <span class="era-acc-en">${esc(e.titleEn)}</span>
-                    <span class="era-acc-ar">${esc(e.titleAr)}</span>
-                  </div>
-                  <span class="era-acc-badge">${esc(e.code)}</span>
-                </summary>
-                <div class="era-acc-body">
-                  <div class="micro-en" style="border:1px solid var(--border-main);margin-bottom:12px;">
-                    <div class="micro-en-label">KEY EXAM POINTS (ENGLISH)</div>
-                    <div class="micro-en-body">
-                      <ul class="en-list">
-                        ${e.enPoints.map(pt => `<li>${pt}</li>`).join("")}
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div class="ar-block" style="margin-bottom:12px;">
-                    <div class="ar-block-title">الخلاصة القصصية بالمصري</div>
-                    <div class="ar-block-content">${e.arSummary}</div>
-                  </div>
-
-                  <div class="micro-basmaga" style="border:1.5px solid var(--border-main);">
-                    <div class="basmaga-head-row">
-                      <span class="basmaga-tag">البصمجة السريعة ⚡</span>
-                      <span class="font-meta" style="font-size:0.76rem;color:var(--ink-55);">MUST-KNOW FACTS</span>
-                    </div>
-                    <div class="basmaga-grid">
-                      ${e.basmaga.map(b => `<div class="basmaga-item"><span class="basmaga-bullet">◆</span><span>${esc(b)}</span></div>`).join("")}
-                    </div>
-                  </div>
-                </div>
-              </details>
-            `).join("")}
-
-            <div style="text-align:center;margin-top:20px;">
-              <button class="dua-btn" onclick="switchView('timeline')">التالي: خط الزمن والـ Flashcards ➔</button>
+            <div class="lab-readout">
+              ${m === "circuit"
+                ? (brk ? "<strong>انقطاع فوري!</strong> في Circuit Switching لو السلك اتقطع المكالمة بتموت فوراً." : "<strong>Circuit Switching:</strong> مناسب لصوت التليفون (Constant Rate)، لكن مع بيانات الكمبيوتر المتقطعة بيهدر الخط. جرّب ✂️ قطع السلك!")
+                : (brk ? "<strong>ده معنى Robust (التحمّل)!</strong> لما السلك العلوي اتقطع، الحزم <code>[P1][P2][P3]</code> حوّلت تلقائياً للمسار البديل ووصلت سليمة!" : "<strong>Packet Switching:</strong> أكفأ للبيانات الـ Bursty (أكتر من مستخدم يتشاركوا نفس الخط) وأقوى عند الأعطال!")
+              }
             </div>
           </div>
         </div>
       `;
     }
 
-    /* TAB 2: TIMELINE (12 KEY DATES) + 10 FLASHCARDS */
+    function buildLab2() {
+      const m = state.labs.l2Mode, sc = state.labs.l2Scen;
+      const scText = {
+        file: "<strong>TCP (Reliable):</strong> لتوصيل الملفات بدون فقدان عبر إعادة الإرسال بالترتيب (in-sequence retransmission).",
+        voice: "<strong>UDP (Fast):</strong> اتصمّم مخصوص للتطبيقات السريعة اللي متستحملش تأخير زي <strong>Packetized Voice</strong> (غير موثوق بدون flow control).",
+        route: "<strong>IP (Forwarding):</strong> انفصل عن Early TCP عشان يتخصص في توجيه وتمرير الحزم بين الشبكات المختلفة (Internetting — Cerf & Kahn 1974)."
+      }[sc];
+      return `
+        <div class="lab-card">
+          <div class="lab-header">
+            <span class="lab-title">VISUAL LAB 02 • STAND-ALONE NETWORKS → INTERNETWORKING (TCP / UDP / IP)</span>
+            <span class="lab-badge">${m==='isolated'?'CLOSED ISLANDS ✕':'NETWORK OF NETWORKS ✓'}</span>
+          </div>
+          <div class="lab-body">
+            <div class="lab-controls">
+              <button class="lab-btn ${m==='isolated'?'active':''}" onclick="setLab('l2Mode','isolated','lab_internetworking')">شبكات مغلقة (جزر معزولة)</button>
+              <button class="lab-btn ${m==='bridge'?'active':''}" onclick="setLab('l2Mode','bridge','lab_internetworking')">ربط الشبكات (TCP / UDP / IP)</button>
+              ${m==='bridge' ? `
+                <button class="lab-btn ${sc==='file'?'accent':''}" onclick="setLab('l2Scen','file','lab_internetworking')">ملف مهم (TCP)</button>
+                <button class="lab-btn ${sc==='voice'?'accent':''}" onclick="setLab('l2Scen','voice','lab_internetworking')">صوت لايف (UDP)</button>
+                <button class="lab-btn ${sc==='route'?'accent':''}" onclick="setLab('l2Scen','route','lab_internetworking')">توجيه شبكات (IP)</button>
+              ` : ""}
+            </div>
+            <div class="lab-stage">
+              <svg viewBox="0 0 660 165" xmlns="http://www.w3.org/2000/svg">
+                <rect x="20" y="12" width="168" height="54" fill="var(--svg-secondary)" stroke="var(--svg-stroke)" stroke-width="1.8"/>
+                <text x="104" y="36" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14" font-weight="700" fill="var(--svg-on-secondary)">ARPAnet (Closed)</text>
+                <text x="104" y="54" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="11" fill="var(--svg-ink)">IMP Required</text>
+                <rect x="246" y="12" width="168" height="54" fill="var(--svg-secondary)" stroke="var(--svg-stroke)" stroke-width="1.8"/>
+                <text x="330" y="36" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14" font-weight="700" fill="var(--svg-on-secondary)">ALOHANet / Cyclades</text>
+                <text x="330" y="54" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="11" fill="var(--svg-ink)">Hawaii / France (Pouzin)</text>
+                <rect x="472" y="12" width="168" height="54" fill="var(--svg-secondary)" stroke="var(--svg-stroke)" stroke-width="1.8"/>
+                <text x="556" y="36" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14" font-weight="700" fill="var(--svg-on-secondary)">Telenet / IBM SNA</text>
+                <text x="556" y="54" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="11" fill="var(--svg-ink)">BBN / IBM (1969–74)</text>
+                ${m === "isolated" ? `
+                  <text x="217" y="45" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="20" font-weight="700" fill="var(--svg-primary)">✕</text>
+                  <text x="443" y="45" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="20" font-weight="700" fill="var(--svg-primary)">✕</text>
+                  <rect x="96" y="96" width="468" height="48" fill="var(--svg-box)" stroke="var(--svg-primary)" stroke-width="2" stroke-dasharray="6 4"/>
+                  <text x="330" y="125" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14.5" font-weight="700" fill="var(--svg-primary)">NO COMMON ARCHITECTURE — NETWORKS CANNOT TALK!</text>
+                ` : `
+                  <line class="flow-line fast" x1="104" y1="66" x2="104" y2="96" stroke="var(--svg-primary)" stroke-width="2.4"/>
+                  <line class="flow-line fast" x1="330" y1="66" x2="330" y2="96" stroke="var(--svg-primary)" stroke-width="2.4"/>
+                  <line class="flow-line fast" x1="556" y1="66" x2="556" y2="96" stroke="var(--svg-primary)" stroke-width="2.4"/>
+                  <rect x="34" y="96" width="592" height="56" fill="var(--svg-secondary-soft)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <rect x="54" y="106" width="164" height="36" fill="${sc==='file'?'var(--svg-primary)':'var(--svg-box)'}" stroke="var(--svg-stroke)" stroke-width="1.6"/>
+                  <text x="136" y="129" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14.5" font-weight="700" fill="${sc==='file'?'var(--svg-on-primary)':'var(--svg-ink)'}">TCP (RELIABLE)</text>
+                  <rect x="248" y="106" width="164" height="36" fill="${sc==='voice'?'var(--svg-primary)':'var(--svg-box)'}" stroke="var(--svg-stroke)" stroke-width="1.6"/>
+                  <text x="330" y="129" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14.5" font-weight="700" fill="${sc==='voice'?'var(--svg-on-primary)':'var(--svg-ink)'}">UDP (VOICE / FAST)</text>
+                  <rect x="442" y="106" width="164" height="36" fill="${sc==='route'?'var(--svg-primary)':'var(--svg-box)'}" stroke="var(--svg-stroke)" stroke-width="1.6"/>
+                  <text x="524" y="129" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14.5" font-weight="700" fill="${sc==='route'?'var(--svg-on-primary)':'var(--svg-ink)'}">IP (FORWARDING)</text>
+                `}
+              </svg>
+            </div>
+            <div class="lab-readout">${m==='isolated' ? "<strong>أزمة السبعينيات:</strong> شبكات مستقلة كتير لكن مفيش لغة مشتركة تربطهم. اضغط على <strong>ربط الشبكات (TCP/UDP/IP)</strong> وجرّب الأدوار التلاتة!" : scText}</div>
+          </div>
+        </div>
+      `;
+    }
+
+    function buildLab3() {
+      const t = state.labs.l3Tab, on = !!state.labs.l3FlagOn, dom = state.labs.l3Dom;
+      const ips = { "gaia.cs.umass.edu": "128.119.245.12", "mit.edu": "23.45.120.18", "google.com": "142.250.190.46" };
+      const ipOut = ips[dom] || "128.119.245.12";
+      return `
+        <div class="lab-card">
+          <div class="lab-header">
+            <span class="lab-title">VISUAL LAB 03 • JAN 1, 1983 FLAG DAY SWITCH &amp; DNS PHONEBOOK (RFC 801 &amp; 1034)</span>
+            <span class="lab-badge">${t==='flag' ? (on?'JAN 1, 1983: TCP/IP ON 🚩':'PRE-1983: OLD NCP') : 'DNS: NAME → 32-BIT IP'}</span>
+          </div>
+          <div class="lab-body">
+            <div class="lab-controls">
+              <button class="lab-btn ${t==='flag'?'active':''}" onclick="setLab('l3Tab','flag','lab_flagday_dns')">1. يوم الحسم Flag Day (1983)</button>
+              <button class="lab-btn ${t==='dns'?'active':''}" onclick="setLab('l3Tab','dns','lab_flagday_dns')">2. محاكي دليل التليفون DNS</button>
+              ${t==='flag'
+                ? `<button class="lab-btn accent" onclick="setLab('l3FlagOn', ${!on}, 'lab_flagday_dns')">${on ? 'ارجع لقبل 1983 (NCP)' : '🚩 فعّل Flag Day (TCP/IP)'}</button>`
+                : `<button class="lab-btn ${dom==='gaia.cs.umass.edu'?'accent':''}" onclick="setLab('l3Dom','gaia.cs.umass.edu','lab_flagday_dns')">gaia.cs.umass.edu</button>
+                   <button class="lab-btn ${dom==='mit.edu'?'accent':''}" onclick="setLab('l3Dom','mit.edu','lab_flagday_dns')">mit.edu</button>
+                   <button class="lab-btn ${dom==='google.com'?'accent':''}" onclick="setLab('l3Dom','google.com','lab_flagday_dns')">google.com</button>`
+              }
+            </div>
+            <div class="lab-stage">
+              ${t === "flag" ? `
+                <svg viewBox="0 0 660 165" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="18" y="14" width="224" height="136" fill="${on?'var(--svg-primary)':'var(--svg-secondary)'}" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="130" y="44" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="13.5" font-weight="700" fill="${on?'var(--svg-on-primary)':'var(--svg-primary)'}">${on?'FLAG DAY [RFC 801]':'PRE-1983 ERA'}</text>
+                  <text x="130" y="84" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="26" font-weight="700" fill="${on?'var(--svg-on-primary)':'var(--svg-on-secondary)'}">${on?'TCP / IP ✓':'NCP (OLD)'}</text>
+                  <text x="130" y="114" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="12" fill="${on?'var(--svg-on-primary)':'var(--svg-ink)'}">${on?'Jan 1, 1983 — Mandatory Switch':'Replaced on Jan 1, 1983'}</text>
+                  <rect x="262" y="14" width="380" height="136" fill="var(--svg-box)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="452" y="36" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="13" font-weight="700" fill="var(--svg-ink)">HOST GROWTH (1972 → 1980s)</text>
+                  <text x="276" y="64" font-family="Saira Condensed, sans-serif" font-size="12" font-weight="700" fill="var(--svg-ink)">1972 (ARPAnet): ~15 nodes</text>
+                  <rect x="276" y="70" width="36" height="12" fill="var(--svg-secondary)" stroke="var(--svg-stroke)" stroke-width="1"/>
+                  <text x="276" y="100" font-family="Saira Condensed, sans-serif" font-size="12" font-weight="700" fill="var(--svg-ink)">End of 1970s: ~200 hosts</text>
+                  <rect x="276" y="106" width="110" height="12" fill="var(--svg-accent)" stroke="var(--svg-stroke)" stroke-width="1"/>
+                  <text x="276" y="136" font-family="Saira Condensed, sans-serif" font-size="12" font-weight="700" fill="var(--svg-primary)">End of 1980s (+BITNET/CSNET/NSFNET): 100,000 HOSTS!</text>
+                  <rect x="276" y="141" width="${on ? 350 : 12}" height="7" fill="var(--svg-primary)" stroke="var(--svg-stroke)" stroke-width="1"/>
+                </svg>
+              ` : `
+                <svg viewBox="0 0 660 140" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="18" y="30" width="212" height="80" fill="var(--svg-secondary)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="124" y="58" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="12" font-weight="700" fill="var(--svg-ink)">HUMAN-READABLE NAME</text>
+                  <text x="124" y="88" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="16" font-weight="700" fill="var(--svg-primary)">${dom}</text>
+                  <line class="flow-line fast" x1="230" y1="70" x2="286" y2="70" stroke="var(--svg-primary)" stroke-width="3"/>
+                  <rect x="286" y="24" width="88" height="92" fill="var(--svg-primary)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="330" y="64" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="18" font-weight="700" fill="var(--svg-on-primary)">DNS</text>
+                  <text x="330" y="88" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="12" fill="var(--svg-on-primary)">RFC 1034</text>
+                  <line class="flow-line fast" x1="374" y1="70" x2="430" y2="70" stroke="var(--svg-primary)" stroke-width="3"/>
+                  <rect x="430" y="30" width="212" height="80" fill="var(--svg-accent)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="536" y="58" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="12" font-weight="700" fill="var(--svg-on-accent)">32-BIT IP ADDRESS</text>
+                  <text x="536" y="88" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="17" font-weight="700" fill="var(--svg-on-accent)">${ipOut} ✓</text>
+                </svg>
+              `}
+            </div>
+            <div class="lab-readout">
+              ${t === "flag"
+                ? (on ? "<strong>Flag Day (1 يناير 1983):</strong> تحوّل إجباري لجميع الأجهزة لـ TCP/IP + شبكات الجامعات (BITNET, CSNET, NSFNET 56 kbps→1.5 Mbps) + التحكم في الزحام (Jacobson 1988) ← <strong>100,000 جهاز</strong>!"
+                      : "<strong>قبل 1983:</strong> كانت ARPAnet تعمل بـ NCP وبها ~200 جهاز فقط.")
+                : `<strong>محاكي الـ DNS (RFC 1034):</strong> ترجم <code>${dom}</code> إلى عنوانه الرقمي <code>${ipOut}</code> (32-bit IP) في جزء من الثانية!`
+              }
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function buildLab4() {
+      const t = state.labs.l4Tab, yr = Number(state.labs.l4Year || 2011), rm = state.labs.l4Route;
+      const wiredPct = Math.round(Math.max(26, 76 - (yr - 2000) * 2.1));
+      const wirelessPct = Math.round(Math.min(94, 12 + (yr - 2000) * 4.2));
+      const crossed = yr >= 2011;
+      return `
+        <div class="lab-card">
+          <div class="lab-header">
+            <span class="lab-title">VISUAL LAB 04 • GOOGLE/MS PRIVATE PEERING &amp; 2011 WIRELESS CROSSOVER</span>
+            <span class="lab-badge">${t==='wireless'?(crossed?`${yr}: WIRELESS > WIRED ✓`:`${yr}: WIRED LEADS`):'DIRECT PEERING ⚡'}</span>
+          </div>
+          <div class="lab-body">
+            <div class="lab-controls">
+              <button class="lab-btn ${t==='private'?'active':''}" onclick="setLab('l4Tab','private','lab_millennium')">1. الشبكات الخاصة (Private Peering)</button>
+              <button class="lab-btn ${t==='wireless'?'active':''}" onclick="setLab('l4Tab','wireless','lab_millennium')">2. سلايدر تحوّل 2011 اللاسلكي</button>
+              ${t==='private' ? `
+                <button class="lab-btn ${rm==='public'?'accent':''}" onclick="setLab('l4Route','public','lab_millennium')">الإنترنت العام (مزدحم)</button>
+                <button class="lab-btn ${rm==='private'?'accent':''}" onclick="setLab('l4Route','private','lab_millennium')">مسار Google/MS الخاص ⚡</button>
+              ` : ""}
+            </div>
+            ${t === "wireless" ? `
+              <div class="lab-sliders">
+                <div class="lab-slider-box">
+                  <label><span>Timeline Year (2000 – 2020)</span><span>Year: ${yr} ${yr===2011?'★ 2011 CROSSOVER!':''}</span></label>
+                  <input type="range" min="2000" max="2020" value="${yr}" oninput="setLab('l4Year', Number(this.value), 'lab_millennium')" />
+                </div>
+              </div>
+            ` : ""}
+            <div class="lab-stage">
+              ${t === "wireless" ? `
+                <svg viewBox="0 0 660 152" xmlns="http://www.w3.org/2000/svg">
+                  <text x="330" y="20" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="14" font-weight="700" fill="var(--svg-primary)">YEAR ${yr}: ${crossed ? 'WIRELESS SURPASSED WIRED! (MILESTONE: 2011 ✓)' : 'WIRED DEVICES STILL LEAD'}</text>
+                  <text x="20" y="56" font-family="Saira Condensed, sans-serif" font-size="12.5" font-weight="700" fill="var(--svg-ink)">WIRELESS DEVICES (WiFi ≥ 54 Mbps • 3G/4G • iPhones, Androids, iPads)</text>
+                  <rect x="20" y="64" width="620" height="22" fill="var(--svg-box)" stroke="var(--svg-stroke)" stroke-width="1.6"/>
+                  <rect x="20" y="64" width="${Math.round(6.2 * wirelessPct)}" height="22" fill="${crossed?'var(--svg-primary)':'var(--svg-accent)'}" stroke="var(--svg-stroke)" stroke-width="1"/>
+                  <text x="20" y="112" font-family="Saira Condensed, sans-serif" font-size="12.5" font-weight="700" fill="var(--svg-ink)">WIRED DEVICES</text>
+                  <rect x="20" y="120" width="620" height="22" fill="var(--svg-box)" stroke="var(--svg-stroke)" stroke-width="1.6"/>
+                  <rect x="20" y="120" width="${Math.round(6.2 * wiredPct)}" height="22" fill="var(--svg-secondary)" stroke="var(--svg-stroke)" stroke-width="1"/>
+                </svg>
+              ` : `
+                <svg viewBox="0 0 660 165" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="16" y="34" width="128" height="76" fill="var(--svg-secondary)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="80" y="66" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="13.5" font-weight="700" fill="var(--svg-on-secondary)">YOUR HOME</text>
+                  <text x="80" y="88" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="12" fill="var(--svg-primary)">Lower-Tier ISP</text>
+                  <rect x="230" y="12" width="200" height="40" fill="var(--svg-box)" stroke="var(--svg-stroke)" stroke-width="${rm==='public'?2.2:1.2}" opacity="${rm==='public'?1:0.45}"/>
+                  <text x="330" y="36" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="12.5" font-weight="700" fill="var(--svg-ink)">Public Internet (Crowded)</text>
+                  <rect x="190" y="74" width="280" height="48" fill="${rm==='private'?'var(--svg-primary)':'var(--svg-box)'}" stroke="var(--svg-stroke)" stroke-width="2" opacity="${rm==='private'?1:0.45}"/>
+                  <text x="330" y="95" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="13" font-weight="700" fill="${rm==='private'?'var(--svg-on-primary)':'var(--svg-ink)'}">GOOGLE / MICROSOFT PRIVATE NET</text>
+                  <text x="330" y="113" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="11.5" fill="${rm==='private'?'var(--svg-on-primary)':'var(--svg-primary)'}">Bypass Public Net • Direct Peering ⚡</text>
+                  ${rm === "public"
+                    ? `<path class="flow-line slow" d="M 144 58 L 230 32 M 430 32 L 516 58" fill="none" stroke="var(--svg-stroke)" stroke-width="2.4"/>`
+                    : `<path class="flow-line fast" d="M 144 96 L 190 96 M 470 96 L 516 96" fill="none" stroke="var(--svg-primary)" stroke-width="3.6"/>`
+                  }
+                  <rect x="516" y="34" width="128" height="76" fill="var(--svg-accent)" stroke="var(--svg-stroke)" stroke-width="2"/>
+                  <text x="580" y="66" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="13.5" font-weight="700" fill="var(--svg-on-accent)">DATA CENTERS</text>
+                  <text x="580" y="88" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="11.5" fill="var(--svg-on-accent)">Almost Instant! ⚡</text>
+                  <rect x="16" y="132" width="628" height="26" fill="var(--svg-secondary-soft)" stroke="var(--svg-stroke)" stroke-width="1.3"/>
+                  <text x="330" y="149" text-anchor="middle" font-family="Saira Condensed, sans-serif" font-size="12" font-weight="700" fill="var(--svg-ink)">CLOUD APPS (EC2 • Google App Engine • Azure • Alibaba) GET IMPLICIT ACCESS TO THESE PRIVATE NETWORKS!</text>
+                </svg>
+              `}
+            </div>
+            <div class="lab-readout">
+              ${t === "private"
+                ? (rm === "private" ? "<strong>Direct Peering:</strong> جوجل ومايكروسوفت بتتخطى زحمة الإنترنت العام بربط شبكاتها الخاصة مباشرة بشركات النت المحلية (Lower-Tier ISPs) فالبحث يظهر في لمح البصر!" : "<strong>المسار العام:</strong> الحزم تمر عبر راوترات وشبكات وسطية كتير فتتأخر.")
+                : "<strong>ثورة 2011:</strong> حرّك السلايدر وشوف لحظة تفوّق الأجهزة اللاسلكية (WiFi ≥ 54 Mbps و 3G/4G) على السلكية!"
+              }
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* =========================================================================
+       STUDY PART VIEW (TABS 1, 2, 3) — GOLDEN RATIO SIDEBAR + BREATHABLE CARDS
+       ========================================================================= */
+    function renderPartView(partId) {
+      const part = APP_DATA.parts.find(p => p.id === partId);
+      const nextMap = { p1: ["p2", "الجزء الثاني: الثمانينيات (1.7.3) ➔"], p2: ["p3", "الجزء الثالث: التسعينيات والألفية (1.7.4 & 1.7.5) ➔"], p3: ["quiz", "الخط الزمني والاختبار (30 سؤال + 12 بطاقة) ★"] };
+      const [nextId, nextLabel] = nextMap[partId];
+
+      const tocItems = [];
+      part.sections.forEach(sec => {
+        sec.cards.forEach(c => {
+          tocItems.push(`<li><a class="toc-link" href="#${c.id}"><span class="toc-code"><span>${esc(sec.code)}</span><span>${esc(c.badge)}</span></span><span class="toc-title font-en" style="text-align:left;">${esc(c.title)}</span></a></li>`);
+        });
+        if (sec.labId) {
+          tocItems.push(`<li><a class="toc-link" href="#lab-slot-${sec.labId}"><span class="toc-code"><span>INTERACTIVE LAB</span><span>${esc(sec.code)}</span></span><span class="toc-title">محاكي تفاعلي للفصل</span></a></li>`);
+        }
+      });
+
+      return `
+        <div class="workspace with-sidebar">
+          <aside class="editorial-sidebar" aria-label="Chapter Navigation">
+            <div class="sidebar-header">
+              <span>${esc(part.labelEn)}</span>
+              <div class="sidebar-dots"><span></span><span></span></div>
+            </div>
+            <div class="sidebar-body">
+              <div class="scope-pill">${esc(part.scope)}</div>
+              <ul class="toc-list">
+                ${tocItems.join("")}
+              </ul>
+            </div>
+          </aside>
+
+          <div class="reading-column">
+            <div class="chapter-banner">
+              <div class="chapter-banner-meta">${esc(part.labelEn)} • ${esc(part.scope)}</div>
+              <h2>${esc(part.titleEn)}</h2>
+              <div class="banner-ar">${esc(part.titleAr)}</div>
+            </div>
+
+            ${part.sections.map(sec => `
+              <article class="study-section" id="${sec.id}">
+                <div class="section-chrome">
+                  <div class="section-chrome-left">
+                    <span class="sidebar-dots"><span></span><span></span></span>
+                    <span>SECTION ${esc(sec.code)} • ${sec.cards.length} FOCUSED TOPICS</span>
+                  </div>
+                  <div class="section-chrome-right">${esc(sec.era)}</div>
+                </div>
+                <div class="section-inner">
+                  <h3 class="section-headline-en">${esc(sec.titleEn)}</h3>
+                  <div class="section-headline-ar">${esc(sec.titleAr)}</div>
+
+                  <div class="units-stack">
+                    ${sec.cards.map(c => `
+                      <div class="micro-unit" id="${c.id}">
+                        <div class="micro-unit-bar">
+                          <span class="micro-unit-title">${esc(c.title)}</span>
+                          <span class="micro-unit-slide">${esc(c.badge)}</span>
+                        </div>
+                        <div class="micro-en">
+                          <div class="micro-en-label">ENGLISH EXAM CORE (SLIDES + KEY BOOK FACTS)</div>
+                          <div class="micro-en-body">
+                            <ul class="en-list">
+                              ${c.en.map(pt => `<li>${pt}</li>`).join("")}
+                            </ul>
+                          </div>
+                        </div>
+                        <div class="micro-ar">
+                          <div class="micro-ar-label">الشرح القصصي المبسّط بالمصري</div>
+                          <div class="micro-ar-body">${c.ar}</div>
+                        </div>
+                        <div class="micro-basmaga">
+                          <div class="basmaga-head-row">
+                            <span class="basmaga-tag">الخلاصة والبصمجة ⚡</span>
+                            <span class="font-meta" style="font-size:0.76rem;color:var(--ink-55);">KEY TAKEAWAYS</span>
+                          </div>
+                          <div class="basmaga-grid">
+                            ${c.basmaga.map(b => `<div class="basmaga-item"><span class="basmaga-bullet">◆</span><span>${esc(b)}</span></div>`).join("")}
+                          </div>
+                        </div>
+                      </div>
+                    `).join("")}
+                  </div>
+
+                  ${sec.labId ? `<div id="lab-slot-${sec.labId}">${renderLab(sec.labId)}</div>` : ""}
+                </div>
+              </article>
+            `).join("")}
+
+            <div style="text-align:center;margin-top:8px;">
+              <button class="dua-btn" onclick="switchView('${nextId}')">${nextLabel}</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    /* =========================================================================
+       TAB 4: TIMELINE (18 MILESTONES) + 12 FLASHCARDS + 30 QUESTIONS
+       ========================================================================= */
     window.flipFC = function() {
       state.fcFlipped = !state.fcFlipped;
       const slot = document.getElementById("fc-slot");
@@ -1947,23 +2215,44 @@
       `;
     }
 
-    function renderTimelineView() {
+    window.pickQ = function(id, idx) { state.answers[id] = idx; saveState(); render(false); };
+    window.setQFilter = function(val) { state.qFilter = val; render(false); };
+    window.setQSearch = function(val) {
+      state.qSearch = val; render(false);
+      const inp = document.getElementById("q-search-input");
+      if (inp) { inp.focus(); inp.setSelectionRange(val.length, val.length); }
+    };
+    window.resetQuiz = function() { state.answers = {}; saveState(); render(false); };
+
+    function renderQuizAndTimelineView() {
+      const f = state.qFilter, qStr = state.qSearch.trim().toLowerCase();
+      const list = APP_DATA.questions.filter(q => {
+        if (f !== "ALL" && q.era !== f) return false;
+        if (qStr) {
+          const hay = (q.id + " " + q.stem + " " + q.exp + " " + q.options.join(" ")).toLowerCase();
+          if (!hay.includes(qStr)) return false;
+        }
+        return true;
+      });
+      let ans = 0, ok = 0;
+      APP_DATA.questions.forEach(q => { if (state.answers[q.id] !== undefined) { ans++; if (state.answers[q.id] === q.ans) ok++; } });
+
       return `
         <div class="workspace">
           <div class="reading-column">
             <div class="chapter-banner">
-              <div class="chapter-banner-meta">QUICK REVISION • 12 KEY DATES + 10 FLASHCARDS</div>
-              <h2>Master Timeline &amp; Recall Flashcards</h2>
-              <div class="banner-ar">أهم 12 محطة زمنية في القصة كلها + 10 بطاقات مراجعة سريعة!</div>
+              <div class="chapter-banner-meta">REVISION HUB • 18 TIMELINE DATES + 12 FLASHCARDS + 30 QUIZ QUESTIONS</div>
+              <h2>Master Timeline, Flashcards &amp; 30-Question Bank</h2>
+              <div class="banner-ar">كل التواريخ المهمة في جدول واحد + 12 بطاقة حفظ سريع + 30 سؤال شامل للسلايدز والكتاب!</div>
             </div>
 
             <div id="fc-slot">${buildFlashcard()}</div>
 
-            <div class="radar-card">
-              <div class="radar-card-head">★ KEY TIMELINE (1961 – 2011+)</div>
+            <div class="radar-card" style="margin-bottom:24px;">
+              <div class="radar-card-head">★ MASTER TIMELINE — 18 KEY MILESTONES (1940s – 2011+)</div>
               <div class="radar-card-body">
                 <table class="editorial-table">
-                  <thead><tr><th>التاريخ</th><th>القسم</th><th>الحدث الأهم</th></tr></thead>
+                  <thead><tr><th>التاريخ</th><th>القسم</th><th>الحدث الأساسي</th></tr></thead>
                   <tbody>
                     ${APP_DATA.timeline.map(r => `
                       <tr>
@@ -1976,46 +2265,23 @@
                 </table>
               </div>
             </div>
-          </div>
-        </div>
-      `;
-    }
-
-    /* TAB 3: FOCUSED 20-QUESTION QUIZ */
-    window.pickQ = function(id, idx) { state.answers[id] = idx; saveState(); render(false); };
-    window.setQFilter = function(val) { state.filter = val; render(false); };
-    window.resetQuiz = function() { state.answers = {}; saveState(); render(false); };
-
-    function renderQuizView() {
-      const f = state.filter;
-      const list = APP_DATA.questions.filter(q => f === "ALL" || q.era === f);
-      let ans = 0, ok = 0;
-      APP_DATA.questions.forEach(q => { if (state.answers[q.id] !== undefined) { ans++; if (state.answers[q.id] === q.ans) ok++; } });
-
-      return `
-        <div class="workspace">
-          <div class="reading-column">
-            <div class="chapter-banner">
-              <div class="chapter-banner-meta">SELF-CHECK QUIZ • 20 HIGH-YIELD QUESTIONS</div>
-              <h2>Focused History Quiz (20 Questions)</h2>
-              <div class="banner-ar">20 سؤال مركّز على أهم النقاط من السلايدز والكتاب — بتصحيح وتفسير فوري!</div>
-            </div>
 
             <div class="filter-panel">
-              <div class="filter-row" style="justify-content:space-between;align-items:center;margin-bottom:0;">
+              <div class="filter-row" style="justify-content:space-between;align-items:center;">
                 <div style="display:flex;flex-wrap:wrap;gap:8px;">
-                  <button class="filter-chip ${f==='ALL'?'active':''}" onclick="setQFilter('ALL')">ALL (20)</button>
-                  <button class="filter-chip ${f==='1.7.1'?'active':''}" onclick="setQFilter('1.7.1')">1.7.1</button>
-                  <button class="filter-chip ${f==='1.7.2'?'active':''}" onclick="setQFilter('1.7.2')">1.7.2</button>
-                  <button class="filter-chip ${f==='1.7.3'?'active':''}" onclick="setQFilter('1.7.3')">1.7.3</button>
-                  <button class="filter-chip ${f==='1.7.4'?'active':''}" onclick="setQFilter('1.7.4')">1.7.4</button>
-                  <button class="filter-chip ${f==='1.7.5'?'active':''}" onclick="setQFilter('1.7.5')">1.7.5</button>
+                  <button class="filter-chip ${f==='ALL'?'active':''}" onclick="setQFilter('ALL')">ALL (30)</button>
+                  <button class="filter-chip ${f==='1.7.1'?'active':''}" onclick="setQFilter('1.7.1')">1.7.1 (6)</button>
+                  <button class="filter-chip ${f==='1.7.2'?'active':''}" onclick="setQFilter('1.7.2')">1.7.2 (6)</button>
+                  <button class="filter-chip ${f==='1.7.3'?'active':''}" onclick="setQFilter('1.7.3')">1.7.3 (6)</button>
+                  <button class="filter-chip ${f==='1.7.4'?'active':''}" onclick="setQFilter('1.7.4')">1.7.4 (6)</button>
+                  <button class="filter-chip ${f==='1.7.5'?'active':''}" onclick="setQFilter('1.7.5')">1.7.5 (6)</button>
                 </div>
                 <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
-                  <span class="score-badge">SCORE: ${ok} / 20 (${ans} answered)</span>
+                  <span class="score-badge">SCORE: ${ok} / 30 (${ans} answered)</span>
                   <button class="btn-editorial" onclick="resetQuiz()">إعادة ↺</button>
                 </div>
               </div>
+              <input type="search" class="search-input" id="q-search-input" value="${esc(state.qSearch)}" oninput="setQSearch(this.value)" placeholder="ابحث بأي اسم أو تاريخ (Kleinrock, 1969, ALOHA, Ethernet, NSFNET, 1983, Minitel, CERN, 2011, WeChat, Cloud)..." />
             </div>
 
             <div class="q-list">
@@ -2049,14 +2315,16 @@
                     ${picked !== undefined ? `<div class="q-exp-drawer open"><strong>التفسير:</strong> ${esc(q.exp)}</div>` : ""}
                   </div>
                 `;
-              }).join("")}
+              }).join("") || `<div class="q-card"><p>لا توجد أسئلة مطابقة للبحث.</p></div>`}
             </div>
           </div>
         </div>
       `;
     }
 
-    /* TAB 4: BUILT BY AHMED ALI */
+    /* =========================================================================
+       TAB 5: BUILT BY AHMED ALI
+       ========================================================================= */
     function renderCreditsView() {
       const nameStr = "Ahmed Ali";
       let letterIdx = 0;
@@ -2067,14 +2335,14 @@
         letterIdx++;
         return html;
       }).join("");
-      const ticker = `BUILT BY <span>AHMED ALI</span> ★ HISTORY OF THE INTERNET (CLEAN EDITION) ★ 5 ERAS • 12 DATES • 10 FLASHCARDS • 20 QUESTIONS ★ `;
+      const ticker = `BUILT BY <span>AHMED ALI</span> ★ HISTORY OF THE INTERNET (BALANCED EDITION) ★ 11 TOPICS • 4 INTERACTIVE LABS • 18 DATES • 30 QUESTIONS ★ `;
 
       return `
         <div class="workspace">
           <div class="reading-column">
             <section class="credits-stage" id="credits-stage-box">
               <div class="credits-chrome">
-                <div class="section-chrome-left"><span class="sidebar-dots"><span></span><span></span></span><span>COLOPHON • CLEAN EDITION</span></div>
+                <div class="section-chrome-left"><span class="sidebar-dots"><span></span><span></span></span><span>COLOPHON • BALANCED EDITION</span></div>
                 <span class="font-meta">BUILT BY AHMED ALI</span>
               </div>
               <div class="ticker-wrap" aria-hidden="true">
@@ -2087,17 +2355,23 @@
                 <div class="credits-foreground">
                   <div class="built-by-kicker">BUILT BY</div>
                   <div class="ahmed-name-stage"><div class="kinetic-name" aria-label="Ahmed Ali">${kineticLetters}</div></div>
-                  <div class="credits-sub-en">SECTION 1.7 — CLEAN &amp; FOCUSED EDITION</div>
+                  <div class="credits-sub-en">COMPUTER NETWORKS — SECTION 1.7 BALANCED EDITION</div>
                   <div class="dua-card">
                     <p class="dua-main">لا تنسَ أخاك أحمد علي من صالح دعائك 🤍</p>
-                    <p class="dua-sub">نسخة خفيفة ومركّزة لتاريخ شبكات الكمبيوتر والإنترنت (Section 1.7) تجمع أهم نقاط السلايدز والكتاب بدون تعقيد ولا حشو.</p>
+                    <p class="dua-sub">النسخة المتوازنة لتاريخ شبكات الكمبيوتر والإنترنت (Section 1.7): تغطي كل الحقائق المهمة من السلايدز والكتاب بشرح قصصي واضح وتشبيهات عملية + 4 محاكيات تفاعلية و 30 سؤالاً — بدون تعقيد ولا اختصار مخل.</p>
                   </div>
                   <div class="credits-actions">
                     <button class="dua-btn" onclick="triggerDua(event)">🤍 ربنا يوفقك يا أحمد ويجزيك كل خير</button>
-                    <button class="btn-editorial" onclick="switchView('quiz')">ابدأ الاختبار السريع (20 سؤال) ★</button>
+                    <button class="btn-editorial" onclick="switchView('quiz')">افتح الخط الزمني والـ 30 سؤال ★</button>
                   </div>
                   <div class="dua-feedback" id="dua-feedback-line">
                     ${state.duaCount > 0 ? `جزاك الله كل خير يا بطل! عدد الدعوات المسجلة: ${state.duaCount} 🤍` : ""}
+                  </div>
+                  <div class="credits-stats-row">
+                    <div class="credit-stat"><span class="credit-stat-num">11</span><span class="credit-stat-lbl">FOCUSED TOPICS</span></div>
+                    <div class="credit-stat"><span class="credit-stat-num">4</span><span class="credit-stat-lbl">INTERACTIVE LABS</span></div>
+                    <div class="credit-stat"><span class="credit-stat-num">12</span><span class="credit-stat-lbl">FLASHCARDS</span></div>
+                    <div class="credit-stat"><span class="credit-stat-num">30</span><span class="credit-stat-lbl">QUIZ QUESTIONS</span></div>
                   </div>
                 </div>
               </div>
@@ -2125,9 +2399,8 @@
     function render(scrollTop = false) {
       const root = document.getElementById("app-root");
       if (!root) return;
-      if (state.view === "story") root.innerHTML = renderStoryView();
-      else if (state.view === "timeline") root.innerHTML = renderTimelineView();
-      else if (state.view === "quiz") root.innerHTML = renderQuizView();
+      if (state.view === "p1" || state.view === "p2" || state.view === "p3") root.innerHTML = renderPartView(state.view);
+      else if (state.view === "quiz") root.innerHTML = renderQuizAndTimelineView();
       else if (state.view === "credits") root.innerHTML = renderCreditsView();
       updateStats();
       if (scrollTop) window.scrollTo({ top: 0, behavior: "smooth" });
